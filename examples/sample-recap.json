@@ -1,0 +1,154 @@
+{
+  "repo": "nebula",
+  "period": {
+    "label": "2025",
+    "since": "2025-01-01",
+    "until": "2025-12-31"
+  },
+  "author": {
+    "label": "everyone",
+    "keys": []
+  },
+  "totals": {
+    "commits": 600,
+    "insertions": 65285,
+    "deletions": 26671,
+    "filesTouched": 10,
+    "busiestDay": {
+      "date": "2025-01-01",
+      "commits": 5
+    }
+  },
+  "time": {
+    "byHour": [
+      73,
+      78,
+      71,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      10,
+      9,
+      12,
+      10,
+      8,
+      15,
+      8,
+      14,
+      10,
+      10,
+      37,
+      41,
+      68,
+      85
+    ],
+    "byWeekday": [
+      86,
+      76,
+      99,
+      107,
+      86,
+      81,
+      65
+    ],
+    "peakHour": 23,
+    "peakWeekday": 3,
+    "nightOwlPct": 68.33333333333333,
+    "earlyBirdPct": 0,
+    "weekendPct": 25.166666666666664
+  },
+  "streaks": {
+    "longest": 29,
+    "longestStart": "2025-03-02",
+    "longestEnd": "2025-03-30",
+    "current": 0,
+    "activeDays": 204
+  },
+  "files": {
+    "topFiles": [
+      {
+        "path": "src/engine.ts",
+        "commits": 252,
+        "churn": 16679
+      },
+      {
+        "path": "src/parser.ts",
+        "commits": 199,
+        "churn": 12986
+      },
+      {
+        "path": "src/render.ts",
+        "commits": 173,
+        "churn": 12286
+      },
+      {
+        "path": "src/cli.ts",
+        "commits": 144,
+        "churn": 11259
+      },
+      {
+        "path": "src/utils.ts",
+        "commits": 131,
+        "churn": 10047
+      }
+    ],
+    "topDirs": [
+      {
+        "path": "src",
+        "commits": 546
+      },
+      {
+        "path": "(root)",
+        "commits": 142
+      },
+      {
+        "path": "tests",
+        "commits": 125
+      },
+      {
+        "path": "docs",
+        "commits": 59
+      }
+    ],
+    "totalFilesTouched": 10
+  },
+  "messages": {
+    "topWords": [
+      {
+        "word": "fix",
+        "count": 175
+      },
+      {
+        "word": "add",
+        "count": 121
+      },
+      {
+        "word": "api",
+        "count": 51
+      },
+      {
+        "word": "engine",
+        "count": 40
+      },
+      {
+        "word": "dark",
+        "count": 29
+      }
+    ],
+    "avgLength": 18.106666666666666,
+    "wipPct": 17.333333333333336,
+    "fixPct": 32.5,
+    "longestSubject": "fix crash when input is empty",
+    "shortestSubject": "wip"
+  },
+  "persona": {
+    "id": "night-owl",
+    "title": "The Night Owl",
+    "emoji": "🦉",
+    "blurb": "Your best commits happen after dark."
+  }
+}

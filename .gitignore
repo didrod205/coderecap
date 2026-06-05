@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+.idea/
+.vscode/
+# generated recap artifacts (don't commit your own wrapped by accident)
+coderecap.svg
+coderecap.json
+coderecap.md

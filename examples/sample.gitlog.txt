@@ -1,0 +1,1902 @@
+c0de0257c0de0257c0de0257c0de0257c0de0257Jane Doejane@example.com2025-12-31T00:36:14+09:00add usage examples
+29	24	src/parser.ts
+18	5	src/engine.ts
+c0de0256c0de0256c0de0256c0de0256c0de0256Jane Doejane@example.com2025-12-30T02:17:24+09:00simplify config merge
+7	19	src/engine.ts
+406	44	src/parser.ts
+c0de0255c0de0255c0de0255c0de0255c0de0255Jane Doejane@example.com2025-12-30T19:57:49+09:00bugfix: handle null author
+202	178	src/config.ts
+c0de0254c0de0254c0de0254c0de0254c0de0254Jane Doejane@example.com2025-12-25T22:01:02+09:00fix typo in error message
+15	6	src/config.ts
+19	24	docs/guide.md
+c0de0253c0de0253c0de0253c0de0253c0de0253Jane Doejane@example.com2025-12-25T03:12:49+09:00extract render module
+3	0	src/cli.ts
+33	5	src/config.ts
+19	10	src/engine.ts
+c0de0252c0de0252c0de0252c0de0252c0de0252Jane Doejane@example.com2025-12-25T18:11:52+09:00bugfix: handle null author
+12	22	src/parser.ts
+25	12	src/cli.ts
+c0de0251c0de0251c0de0251c0de0251c0de0251Jane Doejane@example.com2025-12-25T23:43:18+09:00add dark theme
+29	9	src/engine.ts
+c0de0250c0de0250c0de0250c0de0250c0de0250Jane Doejane@example.com2025-12-25T00:33:04+09:00fix race in cache layer
+25	1	src/parser.ts
+c0de024fc0de024fc0de024fc0de024fc0de024fJane Doejane@example.com2025-12-23T01:58:02+09:00fix flaky test
+8	12	src/render.ts
+16	13	package.json
+36	22	src/cli.ts
+7	7	src/parser.ts
+c0de024ec0de024ec0de024ec0de024ec0de024eJane Doejane@example.com2025-12-23T00:52:36+09:00fix typo in error message
+21	1	src/cli.ts
+c0de024dc0de024dc0de024dc0de024dc0de024dJane Doejane@example.com2025-12-23T01:56:43+09:00expose plugin API
+13	3	src/parser.ts
+c0de024cc0de024cc0de024cc0de024cc0de024cJane Doejane@example.com2025-12-21T01:50:10+09:00extract render module
+40	20	src/parser.ts
+27	15	src/engine.ts
+c0de024bc0de024bc0de024bc0de024bc0de024bJane Doejane@example.com2025-12-20T02:18:45+09:00document the API
+28	14	src/engine.ts
+c0de024ac0de024ac0de024ac0de024ac0de024aJane Doejane@example.com2025-12-19T17:54:34+09:00revert that
+17	1	src/utils.ts
+32	9	src/parser.ts
+21	16	README.md
+c0de0249c0de0249c0de0249c0de0249c0de0249Jane Doejane@example.com2025-12-19T21:42:05+09:00simplify config merge
+191	53	src/render.ts
+19	14	src/cli.ts
+9	7	src/utils.ts
+c0de0248c0de0248c0de0248c0de0248c0de0248Jane Doejane@example.com2025-12-19T01:37:33+09:00add dark theme
+8	16	src/render.ts
+1	0	src/engine.ts
+c0de0247c0de0247c0de0247c0de0247c0de0247Jane Doejane@example.com2025-12-18T01:22:12+09:00add dark theme
+30	21	src/utils.ts
+c0de0246c0de0246c0de0246c0de0246c0de0246Jane Doejane@example.com2025-12-18T12:50:51+09:00expose plugin API
+36	17	src/cli.ts
+39	21	src/render.ts
+c0de0245c0de0245c0de0245c0de0245c0de0245Jane Doejane@example.com2025-12-17T01:47:19+09:00implement retry backoff
+15	20	src/utils.ts
+38	16	src/parser.ts
+14	4	src/cli.ts
+c0de0244c0de0244c0de0244c0de0244c0de0244Jane Doejane@example.com2025-12-17T00:07:51+09:00fix docs links
+31	12	src/render.ts
+34	20	README.md
+35	12	src/cli.ts
+c0de0243c0de0243c0de0243c0de0243c0de0243Jane Doejane@example.com2025-12-17T22:28:42+09:00fix flaky test
+4	19	src/engine.ts
+39	3	src/parser.ts
+20	24	docs/guide.md
+c0de0242c0de0242c0de0242c0de0242c0de0242Jane Doejane@example.com2025-12-17T23:07:19+09:00fix crash when input is empty
+7	1	src/utils.ts
+7	8	src/render.ts
+c0de0241c0de0241c0de0241c0de0241c0de0241Jane Doejane@example.com2025-12-17T15:50:59+09:00fix memory leak in watcher
+434	93	tests/engine.test.ts
+c0de0240c0de0240c0de0240c0de0240c0de0240Jane Doejane@example.com2025-12-16T13:43:49+09:00fix flaky test
+34	18	README.md
+39	1	src/engine.ts
+c0de023fc0de023fc0de023fc0de023fc0de023fJane Doejane@example.com2025-12-16T20:32:02+09:00support nested configs
+27	15	src/parser.ts
+35	25	tests/engine.test.ts
+c0de023ec0de023ec0de023ec0de023ec0de023eJane Doejane@example.com2025-12-16T00:14:47+09:00document the API
+33	12	src/config.ts
+3	21	src/parser.ts
+c0de023dc0de023dc0de023dc0de023dc0de023dJane Doejane@example.com2025-12-16T23:36:00+09:00expose plugin API
+33	16	docs/guide.md
+c0de023cc0de023cc0de023cc0de023cc0de023cJane Doejane@example.com2025-12-16T20:49:49+09:00fix off-by-one in tokenizer
+33	15	src/parser.ts
+35	16	src/engine.ts
+c0de023bc0de023bc0de023bc0de023bc0de023bJane Doejane@example.com2025-12-15T17:49:54+09:00bugfix: handle null author
+38	8	README.md
+c0de023ac0de023ac0de023ac0de023ac0de023aJane Doejane@example.com2025-12-15T20:15:44+09:00add JSON output
+28	16	src/parser.ts
+19	2	src/cli.ts
+c0de0239c0de0239c0de0239c0de0239c0de0239Jane Doejane@example.com2025-12-15T23:21:21+09:00fix off-by-one in tokenizer
+23	24	src/utils.ts
+25	4	src/engine.ts
+4	23	src/parser.ts
+c0de0238c0de0238c0de0238c0de0238c0de0238Jane Doejane@example.com2025-12-15T23:47:23+09:00fix typo in error message
+19	10	package.json
+22	11	src/engine.ts
+c0de0237c0de0237c0de0237c0de0237c0de0237Jane Doejane@example.com2025-12-15T17:06:19+09:00revert that
+12	23	src/utils.ts
+12	10	src/cli.ts
+4	18	src/render.ts
+c0de0236c0de0236c0de0236c0de0236c0de0236Jane Doejane@example.com2025-12-14T22:40:06+09:00support nested configs
+19	21	src/config.ts
+9	9	src/utils.ts
+36	4	src/engine.ts
+c0de0235c0de0235c0de0235c0de0235c0de0235Jane Doejane@example.com2025-12-14T02:32:45+09:00oops
+31	3	README.md
+c0de0234c0de0234c0de0234c0de0234c0de0234Jane Doejane@example.com2025-12-10T00:55:25+09:00add streaming parser
+11	5	src/engine.ts
+c0de0233c0de0233c0de0233c0de0233c0de0233Jane Doejane@example.com2025-12-10T00:05:59+09:00bugfix: handle null author
+32	22	src/engine.ts
+35	13	src/cli.ts
+c0de0232c0de0232c0de0232c0de0232c0de0232Jane Doejane@example.com2025-12-10T21:34:33+09:00add dark theme
+13	2	src/parser.ts
+c0de0231c0de0231c0de0231c0de0231c0de0231Jane Doejane@example.com2025-12-09T00:08:45+09:00fix docs links
+37	24	tests/engine.test.ts
+32	23	src/engine.ts
+228	200	src/render.ts
+c0de0230c0de0230c0de0230c0de0230c0de0230Jane Doejane@example.com2025-12-09T23:40:18+09:00fix off-by-one in tokenizer
+17	16	README.md
+2	14	src/parser.ts
+25	7	src/render.ts
+c0de022fc0de022fc0de022fc0de022fc0de022fJane Doejane@example.com2025-12-09T23:10:43+09:00fix flaky test
+28	12	docs/guide.md
+216	68	src/engine.ts
+9	11	README.md
+c0de022ec0de022ec0de022ec0de022ec0de022eJane Doejane@example.com2025-12-07T13:42:06+09:00oops
+37	20	src/render.ts
+23	17	src/config.ts
+c0de022dc0de022dc0de022dc0de022dc0de022dJane Doejane@example.com2025-12-07T02:25:35+09:00support nested configs
+5	8	tests/engine.test.ts
+6	5	src/utils.ts
+3	7	src/render.ts
+38	0	src/engine.ts
+c0de022cc0de022cc0de022cc0de022cc0de022cJane Doejane@example.com2025-12-07T13:44:23+09:00rename Scanner to Engine
+31	25	src/render.ts
+c0de022bc0de022bc0de022bc0de022bc0de022bJane Doejane@example.com2025-12-07T23:43:24+09:00rename Scanner to Engine
+19	13	src/engine.ts
+4	10	src/parser.ts
+27	3	src/render.ts
+599	134	src/cli.ts
+c0de022ac0de022ac0de022ac0de022ac0de022aJane Doejane@example.com2025-12-05T00:39:39+09:00fix flaky test
+20	6	src/render.ts
+c0de0229c0de0229c0de0229c0de0229c0de0229Jane Doejane@example.com2025-12-02T23:40:03+09:00wip
+11	21	src/config.ts
+24	14	tests/engine.test.ts
+c0de0228c0de0228c0de0228c0de0228c0de0228Jane Doejane@example.com2025-12-02T02:44:49+09:00support nested configs
+15	7	src/render.ts
+11	23	src/parser.ts
+c0de0227c0de0227c0de0227c0de0227c0de0227Jane Doejane@example.com2025-12-02T23:59:17+09:00update README
+302	123	src/utils.ts
+35	0	src/render.ts
+c0de0226c0de0226c0de0226c0de0226c0de0226Jane Doejane@example.com2025-12-02T02:58:18+09:00expose plugin API
+38	6	src/cli.ts
+c0de0225c0de0225c0de0225c0de0225c0de0225Jane Doejane@example.com2025-12-01T03:24:21+09:00fix memory leak in watcher
+21	12	README.md
+6	4	src/engine.ts
+3	5	package.json
+2	11	docs/guide.md
+c0de0224c0de0224c0de0224c0de0224c0de0224Jane Doejane@example.com2025-12-01T23:47:36+09:00fix docs links
+33	11	src/cli.ts
+1	8	tests/engine.test.ts
+553	179	src/render.ts
+c0de0223c0de0223c0de0223c0de0223c0de0223Jane Doejane@example.com2025-12-01T02:05:40+09:00fix off-by-one in tokenizer
+21	1	tests/engine.test.ts
+23	8	src/parser.ts
+c0de0222c0de0222c0de0222c0de0222c0de0222Jane Doejane@example.com2025-12-01T02:31:31+09:00document the API
+13	5	src/utils.ts
+c0de0221c0de0221c0de0221c0de0221c0de0221Jane Doejane@example.com2025-11-30T22:52:49+09:00add streaming parser
+2	15	src/parser.ts
+40	24	src/engine.ts
+c0de0220c0de0220c0de0220c0de0220c0de0220Jane Doejane@example.com2025-11-30T21:59:17+09:00document the API
+422	106	src/render.ts
+c0de021fc0de021fc0de021fc0de021fc0de021fJane Doejane@example.com2025-11-30T00:37:47+09:00expose plugin API
+14	9	src/engine.ts
+c0de021ec0de021ec0de021ec0de021ec0de021eJane Doejane@example.com2025-11-30T02:52:47+09:00rename Scanner to Engine
+24	25	package.json
+26	18	src/utils.ts
+20	2	src/engine.ts
+15	14	src/config.ts
+c0de021dc0de021dc0de021dc0de021dc0de021dJane Doejane@example.com2025-11-29T23:17:23+09:00fix crash when input is empty
+299	192	src/cli.ts
+c0de021cc0de021cc0de021cc0de021cc0de021cJane Doejane@example.com2025-11-29T01:40:58+09:00fix race in cache layer
+28	9	src/render.ts
+c0de021bc0de021bc0de021bc0de021bc0de021bJane Doejane@example.com2025-11-28T00:28:44+09:00fix race in cache layer
+35	5	src/utils.ts
+36	6	src/engine.ts
+c0de021ac0de021ac0de021ac0de021ac0de021aJane Doejane@example.com2025-11-28T22:07:00+09:00add streaming parser
+223	68	src/parser.ts
+37	9	src/engine.ts
+c0de0219c0de0219c0de0219c0de0219c0de0219Jane Doejane@example.com2025-11-28T01:53:19+09:00fix memory leak in watcher
+1	4	src/engine.ts
+20	25	tests/engine.test.ts
+c0de0218c0de0218c0de0218c0de0218c0de0218Jane Doejane@example.com2025-11-28T16:28:56+09:00fix typo in error message
+19	18	src/engine.ts
+29	16	src/render.ts
+39	10	src/cli.ts
+c0de0217c0de0217c0de0217c0de0217c0de0217Jane Doejane@example.com2025-11-27T00:39:08+09:00simplify config merge
+15	12	src/utils.ts
+7	22	README.md
+33	0	src/engine.ts
+c0de0216c0de0216c0de0216c0de0216c0de0216Jane Doejane@example.com2025-11-27T22:36:13+09:00oops
+33	21	src/utils.ts
+c0de0215c0de0215c0de0215c0de0215c0de0215Jane Doejane@example.com2025-11-24T18:24:27+09:00rename Scanner to Engine
+10	19	src/engine.ts
+21	10	src/utils.ts
+26	25	README.md
+c0de0214c0de0214c0de0214c0de0214c0de0214Jane Doejane@example.com2025-11-21T22:49:17+09:00fix docs links
+13	0	src/parser.ts
+39	4	src/engine.ts
+16	1	tests/engine.test.ts
+34	8	src/render.ts
+c0de0213c0de0213c0de0213c0de0213c0de0213Jane Doejane@example.com2025-11-21T20:11:41+09:00asdf
+9	13	docs/guide.md
+27	23	src/utils.ts
+c0de0212c0de0212c0de0212c0de0212c0de0212Jane Doejane@example.com2025-11-21T01:04:16+09:00fix memory leak in watcher
+14	25	src/engine.ts
+c0de0211c0de0211c0de0211c0de0211c0de0211Jane Doejane@example.com2025-11-19T22:02:29+09:00rename Scanner to Engine
+32	0	src/render.ts
+c0de0210c0de0210c0de0210c0de0210c0de0210Jane Doejane@example.com2025-11-19T01:10:09+09:00wip
+4	15	src/render.ts
+30	25	tests/engine.test.ts
+32	8	src/parser.ts
+c0de020fc0de020fc0de020fc0de020fc0de020fJane Doejane@example.com2025-11-19T00:52:26+09:00support nested configs
+18	3	src/utils.ts
+c0de020ec0de020ec0de020ec0de020ec0de020eJane Doejane@example.com2025-11-19T22:20:19+09:00fix typo in error message
+33	0	src/render.ts
+35	6	src/utils.ts
+2	3	src/cli.ts
+c0de020dc0de020dc0de020dc0de020dc0de020dJane Doejane@example.com2025-11-19T01:28:28+09:00add --watch flag
+21	10	src/render.ts
+c0de020cc0de020cc0de020cc0de020cc0de020cJane Doejane@example.com2025-11-13T00:34:49+09:00fix memory leak in watcher
+6	8	src/render.ts
+20	19	src/engine.ts
+c0de020bc0de020bc0de020bc0de020bc0de020bJane Doejane@example.com2025-11-11T00:14:29+09:00fix flaky test
+23	18	src/render.ts
+34	15	src/config.ts
+c0de020ac0de020ac0de020ac0de020ac0de020aJane Doejane@example.com2025-11-10T17:44:39+09:00more stuff
+14	10	src/config.ts
+28	15	src/utils.ts
+36	11	src/parser.ts
+c0de0209c0de0209c0de0209c0de0209c0de0209Jane Doejane@example.com2025-11-10T21:12:32+09:00fix crash when input is empty
+34	23	src/engine.ts
+33	12	src/config.ts
+c0de0208c0de0208c0de0208c0de0208c0de0208Jane Doejane@example.com2025-11-10T23:17:49+09:00add --watch flag
+17	20	src/config.ts
+13	25	tests/engine.test.ts
+c0de0207c0de0207c0de0207c0de0207c0de0207Jane Doejane@example.com2025-11-10T21:56:47+09:00fix typo in error message
+3	13	src/config.ts
+9	24	src/render.ts
+c0de0206c0de0206c0de0206c0de0206c0de0206Jane Doejane@example.com2025-11-10T02:40:38+09:00update README
+24	18	src/cli.ts
+18	20	src/engine.ts
+28	19	src/parser.ts
+c0de0205c0de0205c0de0205c0de0205c0de0205Jane Doejane@example.com2025-11-09T00:30:00+09:00fix memory leak in watcher
+5	8	src/parser.ts
+29	6	src/config.ts
+2	15	src/cli.ts
+c0de0204c0de0204c0de0204c0de0204c0de0204Jane Doejane@example.com2025-11-09T23:54:34+09:00revert that
+29	14	src/engine.ts
+c0de0203c0de0203c0de0203c0de0203c0de0203Jane Doejane@example.com2025-11-09T09:07:43+09:00add dark theme
+31	22	tests/engine.test.ts
+32	20	src/utils.ts
+36	23	docs/guide.md
+c0de0202c0de0202c0de0202c0de0202c0de0202Jane Doejane@example.com2025-11-06T23:44:22+09:00fix off-by-one in tokenizer
+39	24	README.md
+34	7	src/utils.ts
+c0de0201c0de0201c0de0201c0de0201c0de0201Jane Doejane@example.com2025-11-06T02:23:47+09:00fix docs links
+7	11	tests/engine.test.ts
+37	21	README.md
+13	6	src/engine.ts
+15	1	src/parser.ts
+c0de0200c0de0200c0de0200c0de0200c0de0200Jane Doejane@example.com2025-11-06T22:16:16+09:00add usage examples
+578	93	src/utils.ts
+c0de01ffc0de01ffc0de01ffc0de01ffc0de01ffJane Doejane@example.com2025-11-04T11:48:44+09:00expose plugin API
+30	9	README.md
+25	22	src/utils.ts
+283	54	src/engine.ts
+29	25	tests/engine.test.ts
+c0de01fec0de01fec0de01fec0de01fec0de01feJane Doejane@example.com2025-11-04T23:24:51+09:00bugfix: handle null author
+11	6	src/render.ts
+40	23	src/parser.ts
+40	21	package.json
+16	11	src/cli.ts
+c0de01fdc0de01fdc0de01fdc0de01fdc0de01fdJane Doejane@example.com2025-11-04T02:41:57+09:00add dark theme
+2	23	src/render.ts
+13	3	src/parser.ts
+20	16	src/utils.ts
+c0de01fcc0de01fcc0de01fcc0de01fcc0de01fcJane Doejane@example.com2025-11-04T20:10:39+09:00tidy up types
+25	19	src/render.ts
+c0de01fbc0de01fbc0de01fbc0de01fbc0de01fbJane Doejane@example.com2025-11-02T22:08:47+09:00bugfix: handle null author
+1	9	src/utils.ts
+c0de01fac0de01fac0de01fac0de01fac0de01faJane Doejane@example.com2025-11-02T22:20:24+09:00fix flaky test
+39	12	src/parser.ts
+2	9	src/config.ts
+34	24	src/render.ts
+c0de01f9c0de01f9c0de01f9c0de01f9c0de01f9Jane Doejane@example.com2025-11-02T00:30:02+09:00fix flaky test
+10	11	src/engine.ts
+36	13	src/cli.ts
+c0de01f8c0de01f8c0de01f8c0de01f8c0de01f8Jane Doejane@example.com2025-11-01T22:16:40+09:00checkpoint
+2	4	src/render.ts
+c0de01f7c0de01f7c0de01f7c0de01f7c0de01f7Jane Doejane@example.com2025-10-31T02:19:11+09:00add dark theme
+24	23	src/parser.ts
+10	6	src/config.ts
+c0de01f6c0de01f6c0de01f6c0de01f6c0de01f6Jane Doejane@example.com2025-10-31T22:56:08+09:00support nested configs
+8	1	src/parser.ts
+c0de01f5c0de01f5c0de01f5c0de01f5c0de01f5Jane Doejane@example.com2025-10-30T23:24:22+09:00support nested configs
+19	9	src/parser.ts
+1	23	src/render.ts
+3	13	src/utils.ts
+c0de01f4c0de01f4c0de01f4c0de01f4c0de01f4Jane Doejane@example.com2025-10-30T20:20:23+09:00extract render module
+14	19	src/parser.ts
+14	14	src/render.ts
+6	20	src/engine.ts
+c0de01f3c0de01f3c0de01f3c0de01f3c0de01f3Jane Doejane@example.com2025-10-30T02:27:06+09:00fix typo in error message
+6	22	src/cli.ts
+c0de01f2c0de01f2c0de01f2c0de01f2c0de01f2Jane Doejane@example.com2025-10-30T02:59:02+09:00bugfix: handle null author
+1	17	src/parser.ts
+c0de01f1c0de01f1c0de01f1c0de01f1c0de01f1Jane Doejane@example.com2025-10-30T10:11:11+09:00fix memory leak in watcher
+23	15	src/cli.ts
+13	3	src/parser.ts
+c0de01f0c0de01f0c0de01f0c0de01f0c0de01f0Jane Doejane@example.com2025-10-29T03:59:34+09:00add streaming parser
+513	108	src/cli.ts
+27	14	src/engine.ts
+c0de01efc0de01efc0de01efc0de01efc0de01efJane Doejane@example.com2025-10-29T00:25:37+09:00fix typo in error message
+24	19	src/render.ts
+28	10	src/utils.ts
+39	0	src/parser.ts
+c0de01eec0de01eec0de01eec0de01eec0de01eeJane Doejane@example.com2025-10-29T01:20:38+09:00asdf
+19	0	src/cli.ts
+34	23	tests/engine.test.ts
+36	3	src/engine.ts
+c0de01edc0de01edc0de01edc0de01edc0de01edJane Doejane@example.com2025-10-29T21:28:30+09:00add --watch flag
+38	17	src/parser.ts
+c0de01ecc0de01ecc0de01ecc0de01ecc0de01ecJane Doejane@example.com2025-10-29T23:16:53+09:00fix memory leak in watcher
+4	25	docs/guide.md
+13	11	tests/engine.test.ts
+186	97	src/utils.ts
+28	19	src/cli.ts
+c0de01ebc0de01ebc0de01ebc0de01ebc0de01ebJane Doejane@example.com2025-10-22T10:42:19+09:00tmp
+10	2	docs/guide.md
+c0de01eac0de01eac0de01eac0de01eac0de01eaJane Doejane@example.com2025-10-20T00:35:04+09:00update README
+22	13	README.md
+c0de01e9c0de01e9c0de01e9c0de01e9c0de01e9Jane Doejane@example.com2025-10-20T14:32:59+09:00wip: refactor
+228	123	src/render.ts
+25	18	src/parser.ts
+31	21	src/engine.ts
+c0de01e8c0de01e8c0de01e8c0de01e8c0de01e8Jane Doejane@example.com2025-10-20T23:27:16+09:00update README
+304	47	tests/engine.test.ts
+414	119	README.md
+c0de01e7c0de01e7c0de01e7c0de01e7c0de01e7Jane Doejane@example.com2025-10-20T01:52:07+09:00add JSON output
+30	16	src/utils.ts
+33	10	src/cli.ts
+221	59	src/render.ts
+c0de01e6c0de01e6c0de01e6c0de01e6c0de01e6Jane Doejane@example.com2025-10-19T01:06:16+09:00asdf
+10	14	src/render.ts
+27	23	src/engine.ts
+14	0	src/parser.ts
+c0de01e5c0de01e5c0de01e5c0de01e5c0de01e5Jane Doejane@example.com2025-10-18T01:40:37+09:00add usage examples
+10	20	src/engine.ts
+c0de01e4c0de01e4c0de01e4c0de01e4c0de01e4Jane Doejane@example.com2025-10-18T01:12:01+09:00fix memory leak in watcher
+11	0	src/engine.ts
+3	1	src/render.ts
+c0de01e3c0de01e3c0de01e3c0de01e3c0de01e3Jane Doejane@example.com2025-10-18T09:42:09+09:00fix flaky test
+9	20	src/engine.ts
+29	14	src/parser.ts
+27	11	src/render.ts
+c0de01e2c0de01e2c0de01e2c0de01e2c0de01e2Jane Doejane@example.com2025-10-17T23:01:31+09:00add --watch flag
+9	20	src/parser.ts
+19	23	src/engine.ts
+18	19	src/render.ts
+c0de01e1c0de01e1c0de01e1c0de01e1c0de01e1Jane Doejane@example.com2025-10-17T03:06:25+09:00refactor engine internals
+8	9	src/engine.ts
+c0de01e0c0de01e0c0de01e0c0de01e0c0de01e0Jane Doejane@example.com2025-10-17T01:15:34+09:00refactor engine internals
+34	19	README.md
+c0de01dfc0de01dfc0de01dfc0de01dfc0de01dfJane Doejane@example.com2025-10-17T00:19:41+09:00checkpoint
+7	5	src/engine.ts
+4	14	src/cli.ts
+c0de01dec0de01dec0de01dec0de01dec0de01deJane Doejane@example.com2025-10-17T23:12:03+09:00fix off-by-one in tokenizer
+5	5	src/parser.ts
+36	8	src/cli.ts
+1	18	src/engine.ts
+27	11	README.md
+c0de01ddc0de01ddc0de01ddc0de01ddc0de01ddJane Doejane@example.com2025-10-14T00:57:30+09:00extract render module
+13	22	src/parser.ts
+c0de01dcc0de01dcc0de01dcc0de01dcc0de01dcJane Doejane@example.com2025-10-14T01:25:30+09:00support nested configs
+23	6	README.md
+18	12	src/parser.ts
+21	21	tests/engine.test.ts
+c0de01dbc0de01dbc0de01dbc0de01dbc0de01dbJane Doejane@example.com2025-10-14T03:01:34+09:00oops
+11	7	src/engine.ts
+c0de01dac0de01dac0de01dac0de01dac0de01daJane Doejane@example.com2025-10-11T00:26:14+09:00asdf
+15	4	package.json
+c0de01d9c0de01d9c0de01d9c0de01d9c0de01d9Jane Doejane@example.com2025-10-11T23:50:21+09:00oops
+21	7	src/utils.ts
+31	15	src/parser.ts
+12	5	src/render.ts
+c0de01d8c0de01d8c0de01d8c0de01d8c0de01d8Jane Doejane@example.com2025-10-09T00:05:45+09:00expose plugin API
+15	1	src/engine.ts
+22	8	src/parser.ts
+c0de01d7c0de01d7c0de01d7c0de01d7c0de01d7Jane Doejane@example.com2025-10-07T02:23:56+09:00fix memory leak in watcher
+7	2	tests/engine.test.ts
+5	9	src/engine.ts
+c0de01d6c0de01d6c0de01d6c0de01d6c0de01d6Jane Doejane@example.com2025-10-07T00:37:28+09:00rename Scanner to Engine
+28	14	tests/engine.test.ts
+36	0	src/cli.ts
+c0de01d5c0de01d5c0de01d5c0de01d5c0de01d5Jane Doejane@example.com2025-10-07T02:18:55+09:00revert that
+355	72	src/engine.ts
+c0de01d4c0de01d4c0de01d4c0de01d4c0de01d4Jane Doejane@example.com2025-10-07T20:06:01+09:00rename Scanner to Engine
+40	23	src/render.ts
+c0de01d3c0de01d3c0de01d3c0de01d3c0de01d3Jane Doejane@example.com2025-10-06T02:25:53+09:00fix crash when input is empty
+19	23	src/render.ts
+13	0	docs/guide.md
+38	8	tests/engine.test.ts
+c0de01d2c0de01d2c0de01d2c0de01d2c0de01d2Jane Doejane@example.com2025-10-06T03:57:37+09:00support nested configs
+36	18	tests/engine.test.ts
+c0de01d1c0de01d1c0de01d1c0de01d1c0de01d1Jane Doejane@example.com2025-10-03T23:05:06+09:00fix typo in error message
+25	1	src/engine.ts
+30	11	src/parser.ts
+31	20	src/render.ts
+5	8	README.md
+c0de01d0c0de01d0c0de01d0c0de01d0c0de01d0Jane Doejane@example.com2025-10-03T17:18:41+09:00update README
+28	13	src/utils.ts
+c0de01cfc0de01cfc0de01cfc0de01cfc0de01cfJane Doejane@example.com2025-10-02T01:15:47+09:00document the API
+23	0	src/cli.ts
+c0de01cec0de01cec0de01cec0de01cec0de01ceJane Doejane@example.com2025-10-02T03:33:28+09:00add dark theme
+27	6	src/engine.ts
+35	14	package.json
+c0de01cdc0de01cdc0de01cdc0de01cdc0de01cdJane Doejane@example.com2025-10-02T14:42:15+09:00support nested configs
+12	0	src/parser.ts
+c0de01ccc0de01ccc0de01ccc0de01ccc0de01ccJane Doejane@example.com2025-10-02T03:20:11+09:00fix crash when input is empty
+7	2	README.md
+33	11	src/parser.ts
+542	149	src/utils.ts
+c0de01cbc0de01cbc0de01cbc0de01cbc0de01cbJane Doejane@example.com2025-09-29T02:38:26+09:00add --watch flag
+14	24	tests/engine.test.ts
+17	11	src/render.ts
+17	9	src/parser.ts
+c0de01cac0de01cac0de01cac0de01cac0de01caJane Doejane@example.com2025-09-29T18:38:26+09:00bugfix: handle null author
+24	19	src/config.ts
+c0de01c9c0de01c9c0de01c9c0de01c9c0de01c9Jane Doejane@example.com2025-09-29T00:14:20+09:00add --watch flag
+21	7	src/cli.ts
+33	2	package.json
+37	3	src/utils.ts
+30	1	README.md
+c0de01c8c0de01c8c0de01c8c0de01c8c0de01c8Jane Doejane@example.com2025-09-29T18:33:00+09:00add streaming parser
+14	14	src/utils.ts
+24	25	src/engine.ts
+c0de01c7c0de01c7c0de01c7c0de01c7c0de01c7Jane Doejane@example.com2025-09-29T02:22:21+09:00fix crash when input is empty
+17	5	src/engine.ts
+6	14	package.json
+c0de01c6c0de01c6c0de01c6c0de01c6c0de01c6Jane Doejane@example.com2025-09-27T15:48:07+09:00asdf
+23	24	README.md
+c0de01c5c0de01c5c0de01c5c0de01c5c0de01c5Jane Doejane@example.com2025-09-25T19:38:51+09:00bugfix: handle null author
+27	16	src/engine.ts
+23	4	src/render.ts
+23	0	src/config.ts
+551	82	src/parser.ts
+c0de01c4c0de01c4c0de01c4c0de01c4c0de01c4Jane Doejane@example.com2025-09-25T23:57:12+09:00fix off-by-one in tokenizer
+27	19	src/cli.ts
+16	4	src/render.ts
+36	11	README.md
+c0de01c3c0de01c3c0de01c3c0de01c3c0de01c3Jane Doejane@example.com2025-09-25T02:55:34+09:00support nested configs
+39	5	README.md
+c0de01c2c0de01c2c0de01c2c0de01c2c0de01c2Jane Doejane@example.com2025-09-20T17:05:58+09:00support nested configs
+35	8	README.md
+c0de01c1c0de01c1c0de01c1c0de01c1c0de01c1Jane Doejane@example.com2025-09-20T02:13:18+09:00fix race in cache layer
+542	67	src/config.ts
+1	6	src/parser.ts
+c0de01c0c0de01c0c0de01c0c0de01c0c0de01c0Jane Doejane@example.com2025-09-20T02:56:00+09:00bugfix: handle null author
+20	11	src/render.ts
+8	15	tests/engine.test.ts
+c0de01bfc0de01bfc0de01bfc0de01bfc0de01bfJane Doejane@example.com2025-09-20T01:08:33+09:00rename Scanner to Engine
+20	22	src/cli.ts
+177	118	src/render.ts
+2	8	src/parser.ts
+c0de01bec0de01bec0de01bec0de01bec0de01beJane Doejane@example.com2025-09-20T02:45:07+09:00expose plugin API
+27	25	src/utils.ts
+c0de01bdc0de01bdc0de01bdc0de01bdc0de01bdJane Doejane@example.com2025-09-18T01:30:50+09:00add JSON output
+27	21	src/render.ts
+c0de01bcc0de01bcc0de01bcc0de01bcc0de01bcJane Doejane@example.com2025-09-18T21:27:12+09:00refactor engine internals
+38	9	src/cli.ts
+11	21	src/utils.ts
+35	12	src/engine.ts
+c0de01bbc0de01bbc0de01bbc0de01bbc0de01bbJane Doejane@example.com2025-09-18T00:33:53+09:00fix typo in error message
+29	15	src/engine.ts
+32	1	src/utils.ts
+21	12	README.md
+5	5	src/render.ts
+c0de01bac0de01bac0de01bac0de01bac0de01baJane Doejane@example.com2025-09-14T00:38:39+09:00support nested configs
+475	127	README.md
+c0de01b9c0de01b9c0de01b9c0de01b9c0de01b9Jane Doejane@example.com2025-09-14T23:42:36+09:00fix race in cache layer
+15	19	src/parser.ts
+26	19	src/render.ts
+c0de01b8c0de01b8c0de01b8c0de01b8c0de01b8Jane Doejane@example.com2025-09-14T01:33:54+09:00fix flaky test
+15	0	package.json
+22	2	src/render.ts
+27	4	src/cli.ts
+c0de01b7c0de01b7c0de01b7c0de01b7c0de01b7Jane Doejane@example.com2025-09-13T10:05:07+09:00fix memory leak in watcher
+31	20	src/render.ts
+34	22	src/engine.ts
+c0de01b6c0de01b6c0de01b6c0de01b6c0de01b6Jane Doejane@example.com2025-09-12T02:42:30+09:00fix off-by-one in tokenizer
+32	24	src/render.ts
+34	6	src/config.ts
+521	49	package.json
+c0de01b5c0de01b5c0de01b5c0de01b5c0de01b5Jane Doejane@example.com2025-09-12T09:26:22+09:00update README
+11	17	src/parser.ts
+9	5	src/utils.ts
+c0de01b4c0de01b4c0de01b4c0de01b4c0de01b4Jane Doejane@example.com2025-09-11T03:09:55+09:00add --watch flag
+34	8	src/cli.ts
+24	9	src/parser.ts
+c0de01b3c0de01b3c0de01b3c0de01b3c0de01b3Jane Doejane@example.com2025-09-11T20:23:59+09:00fix race in cache layer
+1	24	src/cli.ts
+2	19	src/parser.ts
+c0de01b2c0de01b2c0de01b2c0de01b2c0de01b2Jane Doejane@example.com2025-09-11T22:30:23+09:00fix flaky test
+9	17	src/engine.ts
+c0de01b1c0de01b1c0de01b1c0de01b1c0de01b1Jane Doejane@example.com2025-09-11T01:44:44+09:00implement retry backoff
+153	167	src/utils.ts
+18	19	src/engine.ts
+c0de01b0c0de01b0c0de01b0c0de01b0c0de01b0Jane Doejane@example.com2025-09-11T17:56:12+09:00fix crash when input is empty
+10	15	src/engine.ts
+27	4	src/parser.ts
+36	15	src/render.ts
+c0de01afc0de01afc0de01afc0de01afc0de01afJane Doejane@example.com2025-09-10T01:43:50+09:00asdf
+40	13	src/render.ts
+36	3	src/engine.ts
+c0de01aec0de01aec0de01aec0de01aec0de01aeJane Doejane@example.com2025-09-10T02:27:17+09:00add JSON output
+22	9	package.json
+35	6	src/engine.ts
+c0de01adc0de01adc0de01adc0de01adc0de01adJane Doejane@example.com2025-09-10T21:19:15+09:00fix memory leak in watcher
+23	22	src/cli.ts
+c0de01acc0de01acc0de01acc0de01acc0de01acJane Doejane@example.com2025-09-10T03:33:09+09:00tidy up types
+14	9	src/utils.ts
+33	2	src/engine.ts
+c0de01abc0de01abc0de01abc0de01abc0de01abJane Doejane@example.com2025-09-10T21:21:08+09:00simplify config merge
+38	0	src/render.ts
+24	8	src/engine.ts
+c0de01aac0de01aac0de01aac0de01aac0de01aaJane Doejane@example.com2025-09-09T20:52:49+09:00add JSON output
+22	0	README.md
+353	90	tests/engine.test.ts
+7	23	src/config.ts
+38	23	src/parser.ts
+c0de01a9c0de01a9c0de01a9c0de01a9c0de01a9Jane Doejane@example.com2025-09-08T23:41:37+09:00implement retry backoff
+31	2	src/engine.ts
+16	24	src/render.ts
+38	11	src/parser.ts
+c0de01a8c0de01a8c0de01a8c0de01a8c0de01a8Jane Doejane@example.com2025-09-08T00:31:39+09:00fix off-by-one in tokenizer
+25	0	src/engine.ts
+2	17	src/parser.ts
+c0de01a7c0de01a7c0de01a7c0de01a7c0de01a7Jane Doejane@example.com2025-09-07T22:22:11+09:00add --watch flag
+32	10	src/render.ts
+28	22	src/engine.ts
+c0de01a6c0de01a6c0de01a6c0de01a6c0de01a6Jane Doejane@example.com2025-09-07T01:49:25+09:00add JSON output
+12	9	src/render.ts
+c0de01a5c0de01a5c0de01a5c0de01a5c0de01a5Jane Doejane@example.com2025-09-07T20:46:43+09:00add dark theme
+18	23	docs/guide.md
+c0de01a4c0de01a4c0de01a4c0de01a4c0de01a4Jane Doejane@example.com2025-09-07T01:53:49+09:00support nested configs
+1	1	src/engine.ts
+19	4	src/utils.ts
+21	25	src/cli.ts
+c0de01a3c0de01a3c0de01a3c0de01a3c0de01a3Jane Doejane@example.com2025-09-07T22:20:57+09:00fix flaky test
+7	22	tests/engine.test.ts
+37	3	package.json
+33	1	src/engine.ts
+c0de01a2c0de01a2c0de01a2c0de01a2c0de01a2Jane Doejane@example.com2025-09-05T22:30:16+09:00fix docs links
+30	9	README.md
+29	2	src/engine.ts
+33	13	src/render.ts
+c0de01a1c0de01a1c0de01a1c0de01a1c0de01a1Jane Doejane@example.com2025-09-05T01:20:43+09:00add dark theme
+20	0	src/config.ts
+c0de01a0c0de01a0c0de01a0c0de01a0c0de01a0Jane Doejane@example.com2025-09-05T20:12:34+09:00revert that
+546	124	src/utils.ts
+7	21	docs/guide.md
+40	13	src/parser.ts
+c0de019fc0de019fc0de019fc0de019fc0de019fJane Doejane@example.com2025-09-05T21:26:29+09:00expose plugin API
+40	2	src/engine.ts
+6	24	src/render.ts
+3	10	src/cli.ts
+25	2	tests/engine.test.ts
+c0de019ec0de019ec0de019ec0de019ec0de019eJane Doejane@example.com2025-09-02T20:15:21+09:00add streaming parser
+32	17	src/render.ts
+25	7	src/config.ts
+31	10	src/engine.ts
+8	0	tests/engine.test.ts
+c0de019dc0de019dc0de019dc0de019dc0de019dJane Doejane@example.com2025-09-02T10:49:48+09:00tidy up types
+6	23	src/cli.ts
+16	1	src/utils.ts
+c0de019cc0de019cc0de019cc0de019cc0de019cJane Doejane@example.com2025-09-02T20:16:02+09:00add --watch flag
+459	182	src/parser.ts
+c0de019bc0de019bc0de019bc0de019bc0de019bJane Doejane@example.com2025-09-02T16:54:38+09:00more stuff
+25	14	README.md
+c0de019ac0de019ac0de019ac0de019ac0de019aJane Doejane@example.com2025-08-31T00:30:50+09:00rename Scanner to Engine
+24	14	src/engine.ts
+c0de0199c0de0199c0de0199c0de0199c0de0199Jane Doejane@example.com2025-08-31T11:03:04+09:00add usage examples
+34	19	tests/engine.test.ts
+8	6	src/render.ts
+24	3	docs/guide.md
+c0de0198c0de0198c0de0198c0de0198c0de0198Jane Doejane@example.com2025-08-30T00:04:07+09:00revert that
+7	20	package.json
+5	21	src/render.ts
+23	21	src/parser.ts
+c0de0197c0de0197c0de0197c0de0197c0de0197Jane Doejane@example.com2025-08-30T21:43:23+09:00rename Scanner to Engine
+5	11	src/parser.ts
+15	16	src/engine.ts
+c0de0196c0de0196c0de0196c0de0196c0de0196Jane Doejane@example.com2025-08-30T02:20:28+09:00add usage examples
+19	23	src/cli.ts
+37	20	src/render.ts
+3	1	tests/engine.test.ts
+20	7	docs/guide.md
+c0de0195c0de0195c0de0195c0de0195c0de0195Jane Doejane@example.com2025-08-30T22:55:27+09:00bugfix: handle null author
+18	14	src/engine.ts
+7	3	src/render.ts
+6	6	src/parser.ts
+c0de0194c0de0194c0de0194c0de0194c0de0194Jane Doejane@example.com2025-08-30T22:43:59+09:00fix race in cache layer
+38	5	tests/engine.test.ts
+26	7	src/utils.ts
+c0de0193c0de0193c0de0193c0de0193c0de0193Jane Doejane@example.com2025-08-27T01:33:43+09:00expose plugin API
+10	15	src/parser.ts
+c0de0192c0de0192c0de0192c0de0192c0de0192Jane Doejane@example.com2025-08-27T23:01:32+09:00add usage examples
+36	16	src/utils.ts
+31	17	src/cli.ts
+2	8	src/render.ts
+c0de0191c0de0191c0de0191c0de0191c0de0191Jane Doejane@example.com2025-08-26T01:35:53+09:00wip
+10	15	src/cli.ts
+c0de0190c0de0190c0de0190c0de0190c0de0190Jane Doejane@example.com2025-08-26T16:01:21+09:00update README
+19	7	src/parser.ts
+40	17	src/render.ts
+38	16	src/engine.ts
+c0de018fc0de018fc0de018fc0de018fc0de018fJane Doejane@example.com2025-08-24T02:47:59+09:00fix race in cache layer
+12	2	src/utils.ts
+7	16	package.json
+27	3	src/cli.ts
+4	14	tests/engine.test.ts
+c0de018ec0de018ec0de018ec0de018ec0de018eJane Doejane@example.com2025-08-24T03:39:41+09:00tidy up types
+2	16	package.json
+38	10	src/engine.ts
+6	25	src/parser.ts
+c0de018dc0de018dc0de018dc0de018dc0de018dJane Doejane@example.com2025-08-24T23:54:51+09:00tmp
+3	14	src/cli.ts
+5	23	src/utils.ts
+12	5	src/render.ts
+c0de018cc0de018cc0de018cc0de018cc0de018cJane Doejane@example.com2025-08-19T12:36:10+09:00fix off-by-one in tokenizer
+29	25	src/engine.ts
+26	18	README.md
+3	2	src/cli.ts
+c0de018bc0de018bc0de018bc0de018bc0de018bJane Doejane@example.com2025-08-19T03:20:27+09:00expose plugin API
+38	20	README.md
+c0de018ac0de018ac0de018ac0de018ac0de018aJane Doejane@example.com2025-08-18T16:02:06+09:00revert that
+9	3	tests/engine.test.ts
+1	13	src/render.ts
+22	0	src/engine.ts
+c0de0189c0de0189c0de0189c0de0189c0de0189Jane Doejane@example.com2025-08-18T01:18:18+09:00add dark theme
+36	22	src/cli.ts
+c0de0188c0de0188c0de0188c0de0188c0de0188Jane Doejane@example.com2025-08-16T01:43:52+09:00checkpoint
+35	11	README.md
+c0de0187c0de0187c0de0187c0de0187c0de0187Jane Doejane@example.com2025-08-16T21:03:11+09:00fix off-by-one in tokenizer
+30	1	tests/engine.test.ts
+14	10	src/engine.ts
+c0de0186c0de0186c0de0186c0de0186c0de0186Jane Doejane@example.com2025-08-16T03:09:16+09:00tidy up types
+35	15	docs/guide.md
+c0de0185c0de0185c0de0185c0de0185c0de0185Jane Doejane@example.com2025-08-16T19:30:13+09:00tmp
+37	2	README.md
+28	3	src/cli.ts
+c0de0184c0de0184c0de0184c0de0184c0de0184Jane Doejane@example.com2025-08-15T01:37:07+09:00fix off-by-one in tokenizer
+39	7	src/render.ts
+421	95	package.json
+c0de0183c0de0183c0de0183c0de0183c0de0183Jane Doejane@example.com2025-08-14T01:54:48+09:00fix crash when input is empty
+23	5	tests/engine.test.ts
+c0de0182c0de0182c0de0182c0de0182c0de0182Jane Doejane@example.com2025-08-14T23:46:53+09:00tidy up types
+6	7	src/utils.ts
+24	4	src/parser.ts
+c0de0181c0de0181c0de0181c0de0181c0de0181Jane Doejane@example.com2025-08-13T21:26:50+09:00rename Scanner to Engine
+27	21	tests/engine.test.ts
+33	7	src/engine.ts
+12	21	README.md
+c0de0180c0de0180c0de0180c0de0180c0de0180Jane Doejane@example.com2025-08-10T00:23:03+09:00add streaming parser
+1	22	README.md
+16	21	src/parser.ts
+c0de017fc0de017fc0de017fc0de017fc0de017fJane Doejane@example.com2025-08-10T22:37:40+09:00refactor engine internals
+25	4	src/engine.ts
+35	14	src/cli.ts
+c0de017ec0de017ec0de017ec0de017ec0de017eJane Doejane@example.com2025-08-10T18:30:51+09:00refactor engine internals
+4	9	src/cli.ts
+27	10	README.md
+37	18	src/engine.ts
+15	17	src/config.ts
+c0de017dc0de017dc0de017dc0de017dc0de017dJane Doejane@example.com2025-08-09T00:04:01+09:00oops
+34	14	tests/engine.test.ts
+32	25	src/render.ts
+c0de017cc0de017cc0de017cc0de017cc0de017cJane Doejane@example.com2025-08-06T13:06:49+09:00implement retry backoff
+14	9	src/parser.ts
+35	14	docs/guide.md
+c0de017bc0de017bc0de017bc0de017bc0de017bJane Doejane@example.com2025-08-06T01:52:58+09:00fix flaky test
+14	18	tests/engine.test.ts
+c0de017ac0de017ac0de017ac0de017ac0de017aJane Doejane@example.com2025-08-06T12:16:16+09:00add JSON output
+37	6	src/cli.ts
+18	20	src/engine.ts
+16	20	src/config.ts
+c0de0179c0de0179c0de0179c0de0179c0de0179Jane Doejane@example.com2025-08-06T03:54:31+09:00extract render module
+19	15	src/parser.ts
+12	17	docs/guide.md
+39	3	src/engine.ts
+38	25	tests/engine.test.ts
+c0de0178c0de0178c0de0178c0de0178c0de0178Jane Doejane@example.com2025-08-05T23:24:09+09:00checkpoint
+29	22	src/cli.ts
+25	13	package.json
+308	89	src/utils.ts
+29	3	src/render.ts
+c0de0177c0de0177c0de0177c0de0177c0de0177Jane Doejane@example.com2025-08-05T01:51:08+09:00fix memory leak in watcher
+12	7	src/render.ts
+10	0	src/engine.ts
+c0de0176c0de0176c0de0176c0de0176c0de0176Jane Doejane@example.com2025-08-05T23:55:34+09:00rename Scanner to Engine
+23	23	src/engine.ts
+c0de0175c0de0175c0de0175c0de0175c0de0175Jane Doejane@example.com2025-08-05T21:20:31+09:00fix flaky test
+24	25	src/render.ts
+21	5	src/engine.ts
+c0de0174c0de0174c0de0174c0de0174c0de0174Jane Doejane@example.com2025-08-05T10:14:09+09:00oops
+17	1	src/parser.ts
+c0de0173c0de0173c0de0173c0de0173c0de0173Jane Doejane@example.com2025-08-04T00:59:10+09:00fix off-by-one in tokenizer
+23	19	src/engine.ts
+c0de0172c0de0172c0de0172c0de0172c0de0172Jane Doejane@example.com2025-08-04T01:59:16+09:00fix memory leak in watcher
+38	23	src/parser.ts
+27	19	src/engine.ts
+c0de0171c0de0171c0de0171c0de0171c0de0171Jane Doejane@example.com2025-08-04T13:34:03+09:00more stuff
+10	18	tests/engine.test.ts
+7	15	src/engine.ts
+c0de0170c0de0170c0de0170c0de0170c0de0170Jane Doejane@example.com2025-08-04T02:26:06+09:00extract render module
+3	2	src/config.ts
+19	8	docs/guide.md
+c0de016fc0de016fc0de016fc0de016fc0de016fJane Doejane@example.com2025-08-03T00:38:50+09:00add usage examples
+1	11	package.json
+c0de016ec0de016ec0de016ec0de016ec0de016eJane Doejane@example.com2025-08-02T00:17:08+09:00fix typo in error message
+7	12	src/cli.ts
+31	24	src/render.ts
+c0de016dc0de016dc0de016dc0de016dc0de016dJane Doejane@example.com2025-08-02T20:01:38+09:00fix crash when input is empty
+21	16	docs/guide.md
+c0de016cc0de016cc0de016cc0de016cc0de016cJane Doejane@example.com2025-08-02T00:08:29+09:00support nested configs
+26	1	src/utils.ts
+183	186	src/cli.ts
+c0de016bc0de016bc0de016bc0de016bc0de016bJane Doejane@example.com2025-08-02T21:46:06+09:00fix docs links
+31	4	tests/engine.test.ts
+c0de016ac0de016ac0de016ac0de016ac0de016aJane Doejane@example.com2025-07-31T22:55:08+09:00simplify config merge
+370	117	src/parser.ts
+29	1	src/config.ts
+12	4	src/render.ts
+c0de0169c0de0169c0de0169c0de0169c0de0169Jane Doejane@example.com2025-07-31T20:20:50+09:00fix docs links
+465	43	src/parser.ts
+9	3	src/utils.ts
+c0de0168c0de0168c0de0168c0de0168c0de0168Jane Doejane@example.com2025-07-31T21:21:52+09:00expose plugin API
+467	146	src/engine.ts
+3	9	src/utils.ts
+c0de0167c0de0167c0de0167c0de0167c0de0167Jane Doejane@example.com2025-07-31T22:28:53+09:00refactor engine internals
+38	0	src/engine.ts
+8	3	tests/engine.test.ts
+c0de0166c0de0166c0de0166c0de0166c0de0166Jane Doejane@example.com2025-07-31T14:24:58+09:00rename Scanner to Engine
+40	24	tests/engine.test.ts
+24	0	src/render.ts
+18	8	docs/guide.md
+c0de0165c0de0165c0de0165c0de0165c0de0165Jane Doejane@example.com2025-07-30T03:01:47+09:00more stuff
+39	9	src/utils.ts
+35	2	src/cli.ts
+25	7	src/parser.ts
+c0de0164c0de0164c0de0164c0de0164c0de0164Jane Doejane@example.com2025-07-30T21:24:57+09:00add JSON output
+18	2	src/cli.ts
+525	83	src/utils.ts
+c0de0163c0de0163c0de0163c0de0163c0de0163Jane Doejane@example.com2025-07-30T01:47:03+09:00add dark theme
+286	100	src/utils.ts
+5	0	src/render.ts
+c0de0162c0de0162c0de0162c0de0162c0de0162Jane Doejane@example.com2025-07-30T01:07:05+09:00fix memory leak in watcher
+2	5	src/parser.ts
+36	12	src/engine.ts
+544	195	tests/engine.test.ts
+c0de0161c0de0161c0de0161c0de0161c0de0161Jane Doejane@example.com2025-07-29T23:38:45+09:00fix docs links
+28	4	tests/engine.test.ts
+c0de0160c0de0160c0de0160c0de0160c0de0160Jane Doejane@example.com2025-07-29T23:31:20+09:00simplify config merge
+6	16	src/parser.ts
+c0de015fc0de015fc0de015fc0de015fc0de015fJane Doejane@example.com2025-07-29T21:18:13+09:00fix race in cache layer
+4	3	src/cli.ts
+30	4	src/config.ts
+c0de015ec0de015ec0de015ec0de015ec0de015eJane Doejane@example.com2025-07-29T22:03:47+09:00bugfix: handle null author
+14	13	src/cli.ts
+17	0	src/engine.ts
+c0de015dc0de015dc0de015dc0de015dc0de015dJane Doejane@example.com2025-07-29T00:27:10+09:00asdf
+25	9	src/engine.ts
+26	8	src/cli.ts
+13	14	tests/engine.test.ts
+c0de015cc0de015cc0de015cc0de015cc0de015cJane Doejane@example.com2025-07-27T09:09:06+09:00document the API
+17	2	docs/guide.md
+11	4	src/engine.ts
+c0de015bc0de015bc0de015bc0de015bc0de015bJane Doejane@example.com2025-07-27T01:08:52+09:00document the API
+10	14	tests/engine.test.ts
+31	21	src/render.ts
+24	17	src/utils.ts
+14	7	src/engine.ts
+c0de015ac0de015ac0de015ac0de015ac0de015aJane Doejane@example.com2025-07-26T15:51:12+09:00add streaming parser
+36	10	src/engine.ts
+c0de0159c0de0159c0de0159c0de0159c0de0159Jane Doejane@example.com2025-07-24T01:47:59+09:00add dark theme
+21	7	src/engine.ts
+c0de0158c0de0158c0de0158c0de0158c0de0158Jane Doejane@example.com2025-07-23T17:54:30+09:00implement retry backoff
+10	9	src/engine.ts
+354	131	package.json
+3	18	README.md
+15	11	src/cli.ts
+c0de0157c0de0157c0de0157c0de0157c0de0157Jane Doejane@example.com2025-07-23T23:56:45+09:00revert that
+5	21	src/engine.ts
+37	18	src/parser.ts
+c0de0156c0de0156c0de0156c0de0156c0de0156Jane Doejane@example.com2025-07-22T15:25:20+09:00fix memory leak in watcher
+39	0	src/engine.ts
+28	5	src/utils.ts
+c0de0155c0de0155c0de0155c0de0155c0de0155Jane Doejane@example.com2025-07-22T01:21:01+09:00implement retry backoff
+38	23	README.md
+314	94	src/cli.ts
+c0de0154c0de0154c0de0154c0de0154c0de0154Jane Doejane@example.com2025-07-21T21:03:45+09:00simplify config merge
+32	2	src/cli.ts
+25	3	package.json
+37	4	docs/guide.md
+11	3	src/render.ts
+c0de0153c0de0153c0de0153c0de0153c0de0153Jane Doejane@example.com2025-07-21T11:10:36+09:00rename Scanner to Engine
+19	19	docs/guide.md
+340	115	src/cli.ts
+c0de0152c0de0152c0de0152c0de0152c0de0152Jane Doejane@example.com2025-07-21T23:39:02+09:00fix race in cache layer
+198	149	src/config.ts
+6	14	src/parser.ts
+14	23	src/cli.ts
+c0de0151c0de0151c0de0151c0de0151c0de0151Jane Doejane@example.com2025-07-20T14:26:06+09:00document the API
+15	18	src/render.ts
+c0de0150c0de0150c0de0150c0de0150c0de0150Jane Doejane@example.com2025-07-20T21:54:47+09:00fix crash when input is empty
+38	17	src/render.ts
+c0de014fc0de014fc0de014fc0de014fc0de014fJane Doejane@example.com2025-07-19T23:52:10+09:00fix memory leak in watcher
+30	20	src/engine.ts
+33	0	src/render.ts
+33	15	README.md
+c0de014ec0de014ec0de014ec0de014ec0de014eJane Doejane@example.com2025-07-18T01:54:32+09:00add --watch flag
+23	14	docs/guide.md
+21	16	package.json
+c0de014dc0de014dc0de014dc0de014dc0de014dJane Doejane@example.com2025-07-18T02:42:07+09:00tmp
+25	15	tests/engine.test.ts
+17	13	src/cli.ts
+1	1	src/utils.ts
+c0de014cc0de014cc0de014cc0de014cc0de014cJane Doejane@example.com2025-07-18T01:18:31+09:00add streaming parser
+1	1	src/render.ts
+c0de014bc0de014bc0de014bc0de014bc0de014bJane Doejane@example.com2025-07-18T00:49:59+09:00fix typo in error message
+26	14	tests/engine.test.ts
+34	11	src/cli.ts
+c0de014ac0de014ac0de014ac0de014ac0de014aJane Doejane@example.com2025-07-10T01:47:29+09:00fix docs links
+276	193	src/cli.ts
+11	8	src/parser.ts
+c0de0149c0de0149c0de0149c0de0149c0de0149Jane Doejane@example.com2025-07-10T00:48:07+09:00fix flaky test
+14	22	src/parser.ts
+12	12	README.md
+c0de0148c0de0148c0de0148c0de0148c0de0148Jane Doejane@example.com2025-07-10T23:14:44+09:00fix typo in error message
+38	9	src/parser.ts
+13	6	package.json
+35	19	src/utils.ts
+c0de0147c0de0147c0de0147c0de0147c0de0147Jane Doejane@example.com2025-07-10T20:24:04+09:00fix typo in error message
+28	18	README.md
+33	12	src/engine.ts
+38	2	tests/engine.test.ts
+c0de0146c0de0146c0de0146c0de0146c0de0146Jane Doejane@example.com2025-07-10T00:13:33+09:00more stuff
+17	5	src/engine.ts
+4	24	src/cli.ts
+c0de0145c0de0145c0de0145c0de0145c0de0145Jane Doejane@example.com2025-07-09T23:01:07+09:00more stuff
+31	8	package.json
+13	20	src/parser.ts
+c0de0144c0de0144c0de0144c0de0144c0de0144Jane Doejane@example.com2025-07-09T17:28:44+09:00fix memory leak in watcher
+14	7	tests/engine.test.ts
+2	16	src/parser.ts
+34	3	docs/guide.md
+c0de0143c0de0143c0de0143c0de0143c0de0143Jane Doejane@example.com2025-07-09T23:35:22+09:00add --watch flag
+16	25	src/render.ts
+20	11	src/parser.ts
+c0de0142c0de0142c0de0142c0de0142c0de0142Jane Doejane@example.com2025-07-09T00:50:37+09:00bugfix: handle null author
+25	10	README.md
+22	1	src/engine.ts
+9	6	src/render.ts
+40	5	package.json
+c0de0141c0de0141c0de0141c0de0141c0de0141Jane Doejane@example.com2025-07-09T03:26:09+09:00add usage examples
+25	3	src/cli.ts
+18	2	src/parser.ts
+c0de0140c0de0140c0de0140c0de0140c0de0140Jane Doejane@example.com2025-07-08T01:35:17+09:00fix docs links
+13	25	src/engine.ts
+15	3	package.json
+c0de013fc0de013fc0de013fc0de013fc0de013fJane Doejane@example.com2025-07-08T02:07:40+09:00add dark theme
+16	19	docs/guide.md
+13	4	src/engine.ts
+2	11	src/utils.ts
+c0de013ec0de013ec0de013ec0de013ec0de013eJane Doejane@example.com2025-07-08T03:32:37+09:00implement retry backoff
+23	20	src/engine.ts
+9	4	src/cli.ts
+302	35	src/config.ts
+16	24	src/utils.ts
+c0de013dc0de013dc0de013dc0de013dc0de013dJane Doejane@example.com2025-07-06T01:12:05+09:00extract render module
+28	4	src/engine.ts
+36	5	src/utils.ts
+c0de013cc0de013cc0de013cc0de013cc0de013cJane Doejane@example.com2025-07-06T23:37:17+09:00add streaming parser
+5	5	src/engine.ts
+30	15	src/cli.ts
+37	10	README.md
+c0de013bc0de013bc0de013bc0de013bc0de013bJane Doejane@example.com2025-07-06T03:11:05+09:00revert that
+29	22	src/cli.ts
+10	8	src/render.ts
+8	4	docs/guide.md
+c0de013ac0de013ac0de013ac0de013ac0de013aJane Doejane@example.com2025-07-06T13:08:04+09:00bugfix: handle null author
+27	22	src/parser.ts
+c0de0139c0de0139c0de0139c0de0139c0de0139Jane Doejane@example.com2025-07-02T23:47:48+09:00rename Scanner to Engine
+6	13	src/engine.ts
+9	18	src/render.ts
+c0de0138c0de0138c0de0138c0de0138c0de0138Jane Doejane@example.com2025-07-02T23:36:57+09:00fix memory leak in watcher
+14	2	src/parser.ts
+c0de0137c0de0137c0de0137c0de0137c0de0137Jane Doejane@example.com2025-07-02T15:13:15+09:00simplify config merge
+15	3	tests/engine.test.ts
+32	3	README.md
+26	7	package.json
+c0de0136c0de0136c0de0136c0de0136c0de0136Jane Doejane@example.com2025-07-01T10:25:50+09:00document the API
+9	11	src/engine.ts
+c0de0135c0de0135c0de0135c0de0135c0de0135Jane Doejane@example.com2025-07-01T23:16:37+09:00implement retry backoff
+22	15	src/utils.ts
+26	25	README.md
+c0de0134c0de0134c0de0134c0de0134c0de0134Jane Doejane@example.com2025-07-01T01:01:57+09:00tidy up types
+17	21	src/parser.ts
+11	21	src/cli.ts
+c0de0133c0de0133c0de0133c0de0133c0de0133Jane Doejane@example.com2025-07-01T02:42:14+09:00fix typo in error message
+18	0	src/cli.ts
+38	21	src/engine.ts
+c0de0132c0de0132c0de0132c0de0132c0de0132Jane Doejane@example.com2025-06-30T01:38:30+09:00wip
+36	16	README.md
+8	10	src/engine.ts
+18	9	package.json
+c0de0131c0de0131c0de0131c0de0131c0de0131Jane Doejane@example.com2025-06-30T20:45:22+09:00update README
+13	22	src/engine.ts
+4	19	src/parser.ts
+c0de0130c0de0130c0de0130c0de0130c0de0130Jane Doejane@example.com2025-06-29T01:09:24+09:00fix off-by-one in tokenizer
+308	168	docs/guide.md
+12	5	src/config.ts
+c0de012fc0de012fc0de012fc0de012fc0de012fJane Doejane@example.com2025-06-29T16:36:45+09:00add JSON output
+19	18	src/engine.ts
+c0de012ec0de012ec0de012ec0de012ec0de012eJane Doejane@example.com2025-06-29T17:41:23+09:00fix crash when input is empty
+20	0	src/config.ts
+6	25	src/parser.ts
+c0de012dc0de012dc0de012dc0de012dc0de012dJane Doejane@example.com2025-06-29T00:56:22+09:00implement retry backoff
+567	128	src/engine.ts
+35	8	src/parser.ts
+c0de012cc0de012cc0de012cc0de012cc0de012cJane Doejane@example.com2025-06-28T03:09:59+09:00tmp
+12	22	src/cli.ts
+3	5	tests/engine.test.ts
+4	4	package.json
+17	3	src/render.ts
+c0de012bc0de012bc0de012bc0de012bc0de012bJane Doejane@example.com2025-06-28T03:10:41+09:00add JSON output
+14	10	src/utils.ts
+19	19	package.json
+25	23	tests/engine.test.ts
+17	6	src/engine.ts
+c0de012ac0de012ac0de012ac0de012ac0de012aJane Doejane@example.com2025-06-28T01:09:15+09:00wip: refactor
+25	15	src/utils.ts
+c0de0129c0de0129c0de0129c0de0129c0de0129Jane Doejane@example.com2025-06-26T21:11:28+09:00rename Scanner to Engine
+29	22	src/engine.ts
+20	4	src/cli.ts
+27	10	src/render.ts
+c0de0128c0de0128c0de0128c0de0128c0de0128Jane Doejane@example.com2025-06-26T22:16:21+09:00add streaming parser
+19	23	src/cli.ts
+40	10	src/render.ts
+11	2	src/engine.ts
+c0de0127c0de0127c0de0127c0de0127c0de0127Jane Doejane@example.com2025-06-26T20:27:24+09:00document the API
+9	25	src/render.ts
+31	7	docs/guide.md
+30	20	package.json
+38	25	tests/engine.test.ts
+c0de0126c0de0126c0de0126c0de0126c0de0126Jane Doejane@example.com2025-06-25T03:26:49+09:00bugfix: handle null author
+5	8	tests/engine.test.ts
+c0de0125c0de0125c0de0125c0de0125c0de0125Jane Doejane@example.com2025-06-25T19:50:38+09:00fix race in cache layer
+201	154	src/render.ts
+347	21	tests/engine.test.ts
+c0de0124c0de0124c0de0124c0de0124c0de0124Jane Doejane@example.com2025-06-25T13:05:10+09:00fix crash when input is empty
+36	25	src/parser.ts
+20	20	src/engine.ts
+c0de0123c0de0123c0de0123c0de0123c0de0123Jane Doejane@example.com2025-06-25T23:01:12+09:00rename Scanner to Engine
+29	3	src/utils.ts
+c0de0122c0de0122c0de0122c0de0122c0de0122Jane Doejane@example.com2025-06-25T23:27:58+09:00add --watch flag
+31	24	src/utils.ts
+19	19	src/parser.ts
+8	9	src/engine.ts
+c0de0121c0de0121c0de0121c0de0121c0de0121Jane Doejane@example.com2025-06-24T00:36:31+09:00implement retry backoff
+24	2	package.json
+6	25	tests/engine.test.ts
+c0de0120c0de0120c0de0120c0de0120c0de0120Jane Doejane@example.com2025-06-24T01:31:28+09:00simplify config merge
+31	9	README.md
+502	171	src/cli.ts
+38	1	src/engine.ts
+c0de011fc0de011fc0de011fc0de011fc0de011fJane Doejane@example.com2025-06-23T02:34:07+09:00fix off-by-one in tokenizer
+8	0	src/engine.ts
+11	9	src/utils.ts
+c0de011ec0de011ec0de011ec0de011ec0de011eJane Doejane@example.com2025-06-23T23:27:33+09:00wip
+16	19	tests/engine.test.ts
+25	0	package.json
+13	18	src/parser.ts
+c0de011dc0de011dc0de011dc0de011dc0de011dJane Doejane@example.com2025-06-22T11:34:36+09:00tidy up types
+33	12	src/cli.ts
+28	18	README.md
+c0de011cc0de011cc0de011cc0de011cc0de011cJane Doejane@example.com2025-06-18T22:53:41+09:00fix crash when input is empty
+24	6	src/parser.ts
+c0de011bc0de011bc0de011bc0de011bc0de011bJane Doejane@example.com2025-06-15T22:55:28+09:00fix crash when input is empty
+38	17	src/render.ts
+571	57	package.json
+4	22	src/cli.ts
+3	16	src/parser.ts
+c0de011ac0de011ac0de011ac0de011ac0de011aJane Doejane@example.com2025-06-11T01:46:26+09:00update README
+29	5	src/engine.ts
+3	22	package.json
+12	8	src/parser.ts
+35	19	src/config.ts
+c0de0119c0de0119c0de0119c0de0119c0de0119Jane Doejane@example.com2025-06-11T01:48:01+09:00wip: refactor
+1	24	src/engine.ts
+26	10	src/cli.ts
+570	36	src/render.ts
+c0de0118c0de0118c0de0118c0de0118c0de0118Jane Doejane@example.com2025-06-11T01:42:04+09:00extract render module
+4	6	src/engine.ts
+c0de0117c0de0117c0de0117c0de0117c0de0117Jane Doejane@example.com2025-06-11T21:38:54+09:00add usage examples
+23	12	src/parser.ts
+13	22	src/render.ts
+c0de0116c0de0116c0de0116c0de0116c0de0116Jane Doejane@example.com2025-06-11T21:56:56+09:00fix flaky test
+22	21	src/parser.ts
+c0de0115c0de0115c0de0115c0de0115c0de0115Jane Doejane@example.com2025-06-06T12:50:29+09:00add streaming parser
+8	13	src/cli.ts
+c0de0114c0de0114c0de0114c0de0114c0de0114Jane Doejane@example.com2025-06-06T02:54:02+09:00fix crash when input is empty
+33	3	src/engine.ts
+10	4	src/config.ts
+c0de0113c0de0113c0de0113c0de0113c0de0113Jane Doejane@example.com2025-06-06T23:44:06+09:00rename Scanner to Engine
+13	21	src/cli.ts
+15	24	src/render.ts
+513	118	docs/guide.md
+c0de0112c0de0112c0de0112c0de0112c0de0112Jane Doejane@example.com2025-06-06T15:29:57+09:00update README
+207	57	src/parser.ts
+39	12	src/cli.ts
+7	5	docs/guide.md
+c0de0111c0de0111c0de0111c0de0111c0de0111Jane Doejane@example.com2025-06-05T02:11:26+09:00fix docs links
+24	18	src/cli.ts
+25	22	README.md
+5	15	src/parser.ts
+c0de0110c0de0110c0de0110c0de0110c0de0110Jane Doejane@example.com2025-06-03T22:32:19+09:00tmp
+32	23	src/cli.ts
+17	0	src/engine.ts
+34	14	README.md
+c0de010fc0de010fc0de010fc0de010fc0de010fJane Doejane@example.com2025-06-03T15:34:08+09:00fix flaky test
+32	25	src/utils.ts
+c0de010ec0de010ec0de010ec0de010ec0de010eJane Doejane@example.com2025-06-01T10:44:57+09:00wip
+597	30	tests/engine.test.ts
+6	18	src/engine.ts
+15	13	src/render.ts
+c0de010dc0de010dc0de010dc0de010dc0de010dJane Doejane@example.com2025-06-01T00:39:54+09:00document the API
+7	11	src/utils.ts
+29	24	src/render.ts
+c0de010cc0de010cc0de010cc0de010cc0de010cJane Doejane@example.com2025-06-01T00:06:15+09:00support nested configs
+8	21	src/engine.ts
+34	18	src/cli.ts
+c0de010bc0de010bc0de010bc0de010bc0de010bJane Doejane@example.com2025-05-31T20:42:50+09:00add streaming parser
+36	19	src/render.ts
+c0de010ac0de010ac0de010ac0de010ac0de010aJane Doejane@example.com2025-05-31T01:46:56+09:00update README
+18	0	src/engine.ts
+c0de0109c0de0109c0de0109c0de0109c0de0109Jane Doejane@example.com2025-05-31T01:41:53+09:00fix memory leak in watcher
+8	25	src/engine.ts
+22	22	src/utils.ts
+25	19	tests/engine.test.ts
+c0de0108c0de0108c0de0108c0de0108c0de0108Jane Doejane@example.com2025-05-31T03:03:52+09:00fix flaky test
+26	10	src/engine.ts
+c0de0107c0de0107c0de0107c0de0107c0de0107Jane Doejane@example.com2025-05-31T23:40:34+09:00rename Scanner to Engine
+36	18	docs/guide.md
+11	12	src/utils.ts
+4	11	src/render.ts
+40	8	package.json
+c0de0106c0de0106c0de0106c0de0106c0de0106Jane Doejane@example.com2025-05-30T12:38:46+09:00simplify config merge
+4	12	src/engine.ts
+c0de0105c0de0105c0de0105c0de0105c0de0105Jane Doejane@example.com2025-05-30T20:31:53+09:00document the API
+40	7	src/parser.ts
+38	19	src/cli.ts
+c0de0104c0de0104c0de0104c0de0104c0de0104Jane Doejane@example.com2025-05-30T02:30:28+09:00add dark theme
+17	9	src/parser.ts
+27	2	src/engine.ts
+c0de0103c0de0103c0de0103c0de0103c0de0103Jane Doejane@example.com2025-05-30T20:01:38+09:00rename Scanner to Engine
+12	23	src/parser.ts
+24	23	src/render.ts
+36	18	src/engine.ts
+c0de0102c0de0102c0de0102c0de0102c0de0102Jane Doejane@example.com2025-05-30T22:00:29+09:00expose plugin API
+30	15	src/engine.ts
+38	15	src/utils.ts
+c0de0101c0de0101c0de0101c0de0101c0de0101Jane Doejane@example.com2025-05-29T11:53:44+09:00document the API
+21	19	src/utils.ts
+c0de0100c0de0100c0de0100c0de0100c0de0100Jane Doejane@example.com2025-05-29T22:24:59+09:00asdf
+21	19	src/cli.ts
+c0de00ffc0de00ffc0de00ffc0de00ffc0de00ffJane Doejane@example.com2025-05-29T12:21:38+09:00fix memory leak in watcher
+18	8	src/cli.ts
+16	18	src/parser.ts
+c0de00fec0de00fec0de00fec0de00fec0de00feJane Doejane@example.com2025-05-28T23:25:06+09:00add JSON output
+16	2	src/render.ts
+36	1	docs/guide.md
+17	22	src/config.ts
+c0de00fdc0de00fdc0de00fdc0de00fdc0de00fdJane Doejane@example.com2025-05-28T01:53:16+09:00tmp
+8	24	src/utils.ts
+273	26	src/cli.ts
+c0de00fcc0de00fcc0de00fcc0de00fcc0de00fcJane Doejane@example.com2025-05-28T23:39:57+09:00fix race in cache layer
+25	20	README.md
+c0de00fbc0de00fbc0de00fbc0de00fbc0de00fbJane Doejane@example.com2025-05-28T15:09:31+09:00fix docs links
+28	8	src/render.ts
+15	22	src/engine.ts
+c0de00fac0de00fac0de00fac0de00fac0de00faJane Doejane@example.com2025-05-26T23:06:05+09:00expose plugin API
+27	24	src/engine.ts
+c0de00f9c0de00f9c0de00f9c0de00f9c0de00f9Jane Doejane@example.com2025-05-26T20:45:54+09:00add usage examples
+19	25	src/utils.ts
+39	21	src/engine.ts
+c0de00f8c0de00f8c0de00f8c0de00f8c0de00f8Jane Doejane@example.com2025-05-24T21:45:55+09:00wip
+30	13	src/parser.ts
+5	23	src/utils.ts
+c0de00f7c0de00f7c0de00f7c0de00f7c0de00f7Jane Doejane@example.com2025-05-23T22:53:57+09:00revert that
+2	1	tests/engine.test.ts
+29	24	src/render.ts
+c0de00f6c0de00f6c0de00f6c0de00f6c0de00f6Jane Doejane@example.com2025-05-23T00:33:48+09:00fix docs links
+6	2	src/config.ts
+c0de00f5c0de00f5c0de00f5c0de00f5c0de00f5Jane Doejane@example.com2025-05-18T22:00:51+09:00fix docs links
+11	12	src/parser.ts
+23	14	src/render.ts
+c0de00f4c0de00f4c0de00f4c0de00f4c0de00f4Jane Doejane@example.com2025-05-18T02:19:49+09:00document the API
+2	24	tests/engine.test.ts
+31	12	package.json
+c0de00f3c0de00f3c0de00f3c0de00f3c0de00f3Jane Doejane@example.com2025-05-18T23:55:34+09:00support nested configs
+483	54	src/render.ts
+22	22	src/engine.ts
+c0de00f2c0de00f2c0de00f2c0de00f2c0de00f2Jane Doejane@example.com2025-05-18T02:16:55+09:00wip: refactor
+17	13	README.md
+21	10	src/utils.ts
+33	11	src/parser.ts
+c0de00f1c0de00f1c0de00f1c0de00f1c0de00f1Jane Doejane@example.com2025-05-18T02:52:37+09:00add streaming parser
+35	9	src/render.ts
+40	12	src/cli.ts
+298	153	src/utils.ts
+c0de00f0c0de00f0c0de00f0c0de00f0c0de00f0Jane Doejane@example.com2025-05-15T00:23:32+09:00add usage examples
+32	8	tests/engine.test.ts
+7	25	src/engine.ts
+c0de00efc0de00efc0de00efc0de00efc0de00efJane Doejane@example.com2025-05-15T23:23:55+09:00fix off-by-one in tokenizer
+40	22	src/engine.ts
+c0de00eec0de00eec0de00eec0de00eec0de00eeJane Doejane@example.com2025-05-14T00:41:18+09:00fix race in cache layer
+481	51	src/render.ts
+34	14	README.md
+30	9	src/utils.ts
+c0de00edc0de00edc0de00edc0de00edc0de00edJane Doejane@example.com2025-05-14T02:37:13+09:00tmp
+21	22	src/engine.ts
+37	24	src/utils.ts
+515	78	src/render.ts
+c0de00ecc0de00ecc0de00ecc0de00ecc0de00ecJane Doejane@example.com2025-05-14T23:48:50+09:00add JSON output
+32	25	src/engine.ts
+18	9	tests/engine.test.ts
+2	18	src/render.ts
+c0de00ebc0de00ebc0de00ebc0de00ebc0de00ebJane Doejane@example.com2025-05-14T02:41:17+09:00fix race in cache layer
+25	13	src/engine.ts
+17	16	src/parser.ts
+23	6	src/render.ts
+23	16	tests/engine.test.ts
+c0de00eac0de00eac0de00eac0de00eac0de00eaJane Doejane@example.com2025-05-14T02:21:53+09:00fix docs links
+29	6	src/engine.ts
+21	8	src/parser.ts
+c0de00e9c0de00e9c0de00e9c0de00e9c0de00e9Jane Doejane@example.com2025-05-12T00:29:47+09:00tmp
+21	1	src/parser.ts
+37	14	src/utils.ts
+11	11	src/render.ts
+c0de00e8c0de00e8c0de00e8c0de00e8c0de00e8Jane Doejane@example.com2025-05-12T01:04:22+09:00fix crash when input is empty
+5	20	src/engine.ts
+33	9	docs/guide.md
+6	22	src/parser.ts
+33	21	tests/engine.test.ts
+c0de00e7c0de00e7c0de00e7c0de00e7c0de00e7Jane Doejane@example.com2025-05-12T00:17:19+09:00implement retry backoff
+21	4	src/render.ts
+c0de00e6c0de00e6c0de00e6c0de00e6c0de00e6Jane Doejane@example.com2025-05-12T01:24:54+09:00revert that
+21	15	src/utils.ts
+39	25	src/engine.ts
+c0de00e5c0de00e5c0de00e5c0de00e5c0de00e5Jane Doejane@example.com2025-05-12T23:32:03+09:00wip
+7	10	src/utils.ts
+31	2	docs/guide.md
+23	24	src/cli.ts
+25	19	src/engine.ts
+c0de00e4c0de00e4c0de00e4c0de00e4c0de00e4Jane Doejane@example.com2025-05-10T12:44:07+09:00refactor engine internals
+24	5	src/engine.ts
+2	10	src/utils.ts
+4	24	src/parser.ts
+c0de00e3c0de00e3c0de00e3c0de00e3c0de00e3Jane Doejane@example.com2025-05-10T19:18:07+09:00tidy up types
+36	5	src/cli.ts
+28	0	src/parser.ts
+27	5	src/render.ts
+c0de00e2c0de00e2c0de00e2c0de00e2c0de00e2Jane Doejane@example.com2025-05-10T23:07:49+09:00fix typo in error message
+26	12	src/utils.ts
+c0de00e1c0de00e1c0de00e1c0de00e1c0de00e1Jane Doejane@example.com2025-05-09T00:32:20+09:00support nested configs
+33	1	src/parser.ts
+c0de00e0c0de00e0c0de00e0c0de00e0c0de00e0Jane Doejane@example.com2025-05-09T22:25:16+09:00support nested configs
+10	9	package.json
+c0de00dfc0de00dfc0de00dfc0de00dfc0de00dfJane Doejane@example.com2025-05-09T18:55:07+09:00document the API
+6	15	README.md
+c0de00dec0de00dec0de00dec0de00dec0de00deJane Doejane@example.com2025-05-09T00:17:35+09:00rename Scanner to Engine
+36	13	src/parser.ts
+465	56	src/utils.ts
+c0de00ddc0de00ddc0de00ddc0de00ddc0de00ddJane Doejane@example.com2025-05-08T00:52:31+09:00add usage examples
+29	1	src/engine.ts
+24	12	src/parser.ts
+29	25	src/cli.ts
+c0de00dcc0de00dcc0de00dcc0de00dcc0de00dcJane Doejane@example.com2025-05-08T14:40:04+09:00add --watch flag
+37	23	src/render.ts
+c0de00dbc0de00dbc0de00dbc0de00dbc0de00dbJane Doejane@example.com2025-05-08T22:26:45+09:00add dark theme
+35	19	src/render.ts
+25	0	src/engine.ts
+20	6	docs/guide.md
+c0de00dac0de00dac0de00dac0de00dac0de00daJane Doejane@example.com2025-05-06T22:58:45+09:00update README
+11	0	src/utils.ts
+11	14	README.md
+9	0	tests/engine.test.ts
+4	3	src/parser.ts
+c0de00d9c0de00d9c0de00d9c0de00d9c0de00d9Jane Doejane@example.com2025-05-06T01:48:00+09:00add --watch flag
+30	9	docs/guide.md
+9	7	tests/engine.test.ts
+164	127	src/engine.ts
+c0de00d8c0de00d8c0de00d8c0de00d8c0de00d8Jane Doejane@example.com2025-05-06T23:30:01+09:00fix off-by-one in tokenizer
+15	22	README.md
+c0de00d7c0de00d7c0de00d7c0de00d7c0de00d7Jane Doejane@example.com2025-05-04T12:56:30+09:00fix crash when input is empty
+12	17	src/parser.ts
+1	24	package.json
+24	24	src/engine.ts
+c0de00d6c0de00d6c0de00d6c0de00d6c0de00d6Jane Doejane@example.com2025-05-04T22:55:34+09:00update README
+7	9	src/parser.ts
+c0de00d5c0de00d5c0de00d5c0de00d5c0de00d5Jane Doejane@example.com2025-05-04T21:08:08+09:00fix flaky test
+23	17	src/render.ts
+c0de00d4c0de00d4c0de00d4c0de00d4c0de00d4Jane Doejane@example.com2025-05-03T23:17:41+09:00add dark theme
+16	12	src/cli.ts
+29	24	src/engine.ts
+35	9	src/parser.ts
+6	17	src/render.ts
+c0de00d3c0de00d3c0de00d3c0de00d3c0de00d3Jane Doejane@example.com2025-05-02T00:01:31+09:00add JSON output
+6	6	src/engine.ts
+33	8	src/parser.ts
+13	11	docs/guide.md
+c0de00d2c0de00d2c0de00d2c0de00d2c0de00d2Jane Doejane@example.com2025-05-02T22:51:24+09:00rename Scanner to Engine
+11	9	docs/guide.md
+2	19	src/engine.ts
+c0de00d1c0de00d1c0de00d1c0de00d1c0de00d1Jane Doejane@example.com2025-05-02T02:56:13+09:00tidy up types
+9	22	src/utils.ts
+c0de00d0c0de00d0c0de00d0c0de00d0c0de00d0Jane Doejane@example.com2025-05-02T00:35:11+09:00fix crash when input is empty
+35	17	src/render.ts
+34	19	src/parser.ts
+c0de00cfc0de00cfc0de00cfc0de00cfc0de00cfJane Doejane@example.com2025-04-30T21:13:02+09:00tidy up types
+20	18	src/render.ts
+11	8	tests/engine.test.ts
+3	5	src/parser.ts
+c0de00cec0de00cec0de00cec0de00cec0de00ceJane Doejane@example.com2025-04-30T11:26:07+09:00fix off-by-one in tokenizer
+8	2	src/utils.ts
+28	20	src/engine.ts
+415	72	src/parser.ts
+c0de00cdc0de00cdc0de00cdc0de00cdc0de00cdJane Doejane@example.com2025-04-30T23:11:42+09:00add JSON output
+29	4	src/render.ts
+2	1	src/config.ts
+c0de00ccc0de00ccc0de00ccc0de00ccc0de00ccJane Doejane@example.com2025-04-30T22:16:50+09:00fix crash when input is empty
+1	1	src/utils.ts
+31	1	src/render.ts
+14	23	tests/engine.test.ts
+c0de00cbc0de00cbc0de00cbc0de00cbc0de00cbJane Doejane@example.com2025-04-29T01:18:35+09:00fix flaky test
+34	19	src/parser.ts
+4	8	src/cli.ts
+c0de00cac0de00cac0de00cac0de00cac0de00caJane Doejane@example.com2025-04-29T23:56:22+09:00add streaming parser
+7	19	package.json
+515	33	src/cli.ts
+34	12	src/render.ts
+c0de00c9c0de00c9c0de00c9c0de00c9c0de00c9Jane Doejane@example.com2025-04-29T23:57:15+09:00add --watch flag
+10	23	src/parser.ts
+7	16	src/render.ts
+38	9	tests/engine.test.ts
+c0de00c8c0de00c8c0de00c8c0de00c8c0de00c8Jane Doejane@example.com2025-04-29T21:34:09+09:00bugfix: handle null author
+2	9	docs/guide.md
+c0de00c7c0de00c7c0de00c7c0de00c7c0de00c7Jane Doejane@example.com2025-04-27T22:48:39+09:00fix crash when input is empty
+7	13	package.json
+24	7	src/render.ts
+26	25	src/utils.ts
+26	18	src/cli.ts
+c0de00c6c0de00c6c0de00c6c0de00c6c0de00c6Jane Doejane@example.com2025-04-24T02:08:52+09:00add streaming parser
+34	9	src/engine.ts
+22	19	src/config.ts
+c0de00c5c0de00c5c0de00c5c0de00c5c0de00c5Jane Doejane@example.com2025-04-24T12:27:39+09:00fix off-by-one in tokenizer
+10	0	src/engine.ts
+c0de00c4c0de00c4c0de00c4c0de00c4c0de00c4Jane Doejane@example.com2025-04-22T18:51:48+09:00fix flaky test
+19	0	package.json
+18	10	src/utils.ts
+15	4	tests/engine.test.ts
+c0de00c3c0de00c3c0de00c3c0de00c3c0de00c3Jane Doejane@example.com2025-04-21T03:21:30+09:00fix flaky test
+40	5	README.md
+189	104	src/render.ts
+28	15	src/engine.ts
+c0de00c2c0de00c2c0de00c2c0de00c2c0de00c2Jane Doejane@example.com2025-04-17T20:41:56+09:00fix crash when input is empty
+39	25	src/engine.ts
+c0de00c1c0de00c1c0de00c1c0de00c1c0de00c1Jane Doejane@example.com2025-04-17T23:00:37+09:00wip
+17	25	src/render.ts
+37	21	tests/engine.test.ts
+321	159	src/engine.ts
+c0de00c0c0de00c0c0de00c0c0de00c0c0de00c0Jane Doejane@example.com2025-04-16T20:44:29+09:00fix typo in error message
+39	15	src/utils.ts
+11	12	src/engine.ts
+c0de00bfc0de00bfc0de00bfc0de00bfc0de00bfJane Doejane@example.com2025-04-16T02:33:42+09:00fix docs links
+29	24	src/cli.ts
+18	15	src/config.ts
+13	25	package.json
+9	8	src/utils.ts
+c0de00bec0de00bec0de00bec0de00bec0de00beJane Doejane@example.com2025-04-15T18:31:15+09:00asdf
+21	21	package.json
+17	21	tests/engine.test.ts
+29	6	README.md
+37	20	src/parser.ts
+c0de00bdc0de00bdc0de00bdc0de00bdc0de00bdJane Doejane@example.com2025-04-15T23:08:34+09:00expose plugin API
+535	65	src/engine.ts
+c0de00bcc0de00bcc0de00bcc0de00bcc0de00bcJane Doejane@example.com2025-04-15T22:51:06+09:00update README
+1	17	src/render.ts
+16	8	src/engine.ts
+40	12	src/parser.ts
+23	16	docs/guide.md
+c0de00bbc0de00bbc0de00bbc0de00bbc0de00bbJane Doejane@example.com2025-04-15T00:01:28+09:00add dark theme
+34	23	src/utils.ts
+39	11	src/render.ts
+c0de00bac0de00bac0de00bac0de00bac0de00baJane Doejane@example.com2025-04-15T01:38:32+09:00update README
+27	17	src/parser.ts
+376	187	src/render.ts
+22	1	src/cli.ts
+c0de00b9c0de00b9c0de00b9c0de00b9c0de00b9Jane Doejane@example.com2025-04-14T01:09:38+09:00fix typo in error message
+40	15	tests/engine.test.ts
+16	19	docs/guide.md
+40	10	src/utils.ts
+c0de00b8c0de00b8c0de00b8c0de00b8c0de00b8Jane Doejane@example.com2025-04-14T11:24:25+09:00fix crash when input is empty
+266	119	src/parser.ts
+4	13	src/config.ts
+19	16	tests/engine.test.ts
+c0de00b7c0de00b7c0de00b7c0de00b7c0de00b7Jane Doejane@example.com2025-04-14T00:08:17+09:00fix race in cache layer
+6	21	src/render.ts
+5	22	src/engine.ts
+7	15	package.json
+c0de00b6c0de00b6c0de00b6c0de00b6c0de00b6Jane Doejane@example.com2025-04-14T02:52:42+09:00simplify config merge
+39	20	src/cli.ts
+31	18	src/engine.ts
+c0de00b5c0de00b5c0de00b5c0de00b5c0de00b5Jane Doejane@example.com2025-04-13T03:53:38+09:00add JSON output
+24	11	src/cli.ts
+39	25	src/render.ts
+28	25	src/parser.ts
+c0de00b4c0de00b4c0de00b4c0de00b4c0de00b4Jane Doejane@example.com2025-04-13T22:05:48+09:00tmp
+8	11	src/utils.ts
+14	12	src/config.ts
+19	4	src/parser.ts
+7	20	src/cli.ts
+c0de00b3c0de00b3c0de00b3c0de00b3c0de00b3Jane Doejane@example.com2025-04-12T02:11:46+09:00fix flaky test
+15	7	src/engine.ts
+c0de00b2c0de00b2c0de00b2c0de00b2c0de00b2Jane Doejane@example.com2025-04-12T01:16:10+09:00add --watch flag
+2	17	src/cli.ts
+c0de00b1c0de00b1c0de00b1c0de00b1c0de00b1Jane Doejane@example.com2025-04-12T22:01:04+09:00fix typo in error message
+19	20	src/engine.ts
+25	4	src/parser.ts
+c0de00b0c0de00b0c0de00b0c0de00b0c0de00b0Jane Doejane@example.com2025-04-12T02:53:38+09:00document the API
+9	10	src/parser.ts
+1	21	README.md
+c0de00afc0de00afc0de00afc0de00afc0de00afJane Doejane@example.com2025-04-10T22:20:03+09:00fix typo in error message
+12	7	src/engine.ts
+c0de00aec0de00aec0de00aec0de00aec0de00aeJane Doejane@example.com2025-04-10T11:09:03+09:00fix race in cache layer
+31	15	src/utils.ts
+c0de00adc0de00adc0de00adc0de00adc0de00adJane Doejane@example.com2025-04-10T12:09:28+09:00refactor engine internals
+6	23	src/cli.ts
+18	16	src/parser.ts
+24	0	src/engine.ts
+9	12	src/utils.ts
+c0de00acc0de00acc0de00acc0de00acc0de00acJane Doejane@example.com2025-04-10T01:31:58+09:00simplify config merge
+19	20	tests/engine.test.ts
+17	16	src/config.ts
+c0de00abc0de00abc0de00abc0de00abc0de00abJane Doejane@example.com2025-04-08T20:39:22+09:00fix typo in error message
+18	25	tests/engine.test.ts
+34	0	src/parser.ts
+c0de00aac0de00aac0de00aac0de00aac0de00aaJane Doejane@example.com2025-04-08T21:38:29+09:00add --watch flag
+30	2	src/config.ts
+14	25	src/utils.ts
+33	21	src/render.ts
+11	10	src/parser.ts
+c0de00a9c0de00a9c0de00a9c0de00a9c0de00a9Jane Doejane@example.com2025-04-08T23:24:09+09:00tidy up types
+385	35	src/engine.ts
+c0de00a8c0de00a8c0de00a8c0de00a8c0de00a8Jane Doejane@example.com2025-04-07T00:25:14+09:00add usage examples
+8	6	src/parser.ts
+c0de00a7c0de00a7c0de00a7c0de00a7c0de00a7Jane Doejane@example.com2025-04-07T02:46:58+09:00checkpoint
+15	3	src/parser.ts
+c0de00a6c0de00a6c0de00a6c0de00a6c0de00a6Jane Doejane@example.com2025-04-07T21:50:02+09:00revert that
+32	0	src/parser.ts
+2	6	src/engine.ts
+545	111	tests/engine.test.ts
+c0de00a5c0de00a5c0de00a5c0de00a5c0de00a5Jane Doejane@example.com2025-04-07T13:44:54+09:00add dark theme
+264	144	src/config.ts
+c0de00a4c0de00a4c0de00a4c0de00a4c0de00a4Jane Doejane@example.com2025-04-07T14:35:21+09:00add JSON output
+30	23	README.md
+5	17	src/render.ts
+c0de00a3c0de00a3c0de00a3c0de00a3c0de00a3Jane Doejane@example.com2025-04-03T23:26:54+09:00implement retry backoff
+6	16	src/utils.ts
+23	7	tests/engine.test.ts
+39	9	README.md
+c0de00a2c0de00a2c0de00a2c0de00a2c0de00a2Jane Doejane@example.com2025-04-03T23:01:02+09:00add dark theme
+34	21	src/utils.ts
+7	16	tests/engine.test.ts
+20	22	src/render.ts
+c0de00a1c0de00a1c0de00a1c0de00a1c0de00a1Jane Doejane@example.com2025-04-03T22:50:06+09:00fix memory leak in watcher
+481	186	README.md
+c0de00a0c0de00a0c0de00a0c0de00a0c0de00a0Jane Doejane@example.com2025-04-03T23:46:17+09:00add --watch flag
+37	25	src/cli.ts
+14	0	src/engine.ts
+1	13	package.json
+c0de009fc0de009fc0de009fc0de009fc0de009fJane Doejane@example.com2025-04-02T20:42:40+09:00add streaming parser
+39	19	package.json
+c0de009ec0de009ec0de009ec0de009ec0de009eJane Doejane@example.com2025-04-02T21:55:06+09:00add JSON output
+4	20	docs/guide.md
+c0de009dc0de009dc0de009dc0de009dc0de009dJane Doejane@example.com2025-03-30T00:11:52+09:00checkpoint
+30	8	src/cli.ts
+23	13	docs/guide.md
+c0de009cc0de009cc0de009cc0de009cc0de009cJane Doejane@example.com2025-03-30T03:39:36+09:00fix race in cache layer
+14	16	tests/engine.test.ts
+28	17	src/engine.ts
+c0de009bc0de009bc0de009bc0de009bc0de009bJane Doejane@example.com2025-03-30T02:20:01+09:00support nested configs
+18	22	src/utils.ts
+16	25	src/engine.ts
+35	10	src/config.ts
+13	7	tests/engine.test.ts
+c0de009ac0de009ac0de009ac0de009ac0de009aJane Doejane@example.com2025-03-30T00:54:55+09:00refactor engine internals
+21	0	src/parser.ts
+16	24	package.json
+18	21	src/engine.ts
+38	24	src/render.ts
+c0de0099c0de0099c0de0099c0de0099c0de0099Jane Doejane@example.com2025-03-29T02:50:19+09:00asdf
+5	18	src/engine.ts
+40	4	src/render.ts
+c0de0098c0de0098c0de0098c0de0098c0de0098Jane Doejane@example.com2025-03-29T23:06:35+09:00support nested configs
+430	191	package.json
+12	7	src/utils.ts
+21	5	src/parser.ts
+c0de0097c0de0097c0de0097c0de0097c0de0097Jane Doejane@example.com2025-03-28T13:51:05+09:00wip: refactor
+39	17	src/engine.ts
+c0de0096c0de0096c0de0096c0de0096c0de0096Jane Doejane@example.com2025-03-28T01:09:24+09:00document the API
+40	9	package.json
+32	19	src/cli.ts
+9	16	src/parser.ts
+c0de0095c0de0095c0de0095c0de0095c0de0095Jane Doejane@example.com2025-03-28T21:11:14+09:00fix memory leak in watcher
+402	200	docs/guide.md
+c0de0094c0de0094c0de0094c0de0094c0de0094Jane Doejane@example.com2025-03-27T20:49:28+09:00add streaming parser
+10	1	README.md
+c0de0093c0de0093c0de0093c0de0093c0de0093Jane Doejane@example.com2025-03-27T22:56:13+09:00add streaming parser
+22	23	package.json
+c0de0092c0de0092c0de0092c0de0092c0de0092Jane Doejane@example.com2025-03-27T16:32:11+09:00fix flaky test
+10	14	tests/engine.test.ts
+1	1	src/cli.ts
+c0de0091c0de0091c0de0091c0de0091c0de0091Jane Doejane@example.com2025-03-27T22:48:54+09:00oops
+31	15	tests/engine.test.ts
+28	5	package.json
+7	0	src/engine.ts
+c0de0090c0de0090c0de0090c0de0090c0de0090Jane Doejane@example.com2025-03-26T22:02:43+09:00tidy up types
+30	13	src/parser.ts
+9	14	src/cli.ts
+c0de008fc0de008fc0de008fc0de008fc0de008fJane Doejane@example.com2025-03-26T02:25:10+09:00fix docs links
+19	23	README.md
+38	20	src/cli.ts
+c0de008ec0de008ec0de008ec0de008ec0de008eJane Doejane@example.com2025-03-26T02:37:59+09:00support nested configs
+29	6	src/engine.ts
+c0de008dc0de008dc0de008dc0de008dc0de008dJane Doejane@example.com2025-03-26T17:19:27+09:00document the API
+11	14	src/config.ts
+20	12	tests/engine.test.ts
+c0de008cc0de008cc0de008cc0de008cc0de008cJane Doejane@example.com2025-03-26T00:43:58+09:00add JSON output
+17	23	src/engine.ts
+c0de008bc0de008bc0de008bc0de008bc0de008bJane Doejane@example.com2025-03-25T23:14:57+09:00rename Scanner to Engine
+14	4	package.json
+35	25	docs/guide.md
+24	19	src/utils.ts
+c0de008ac0de008ac0de008ac0de008ac0de008aJane Doejane@example.com2025-03-25T09:05:26+09:00extract render module
+33	18	README.md
+7	5	src/engine.ts
+c0de0089c0de0089c0de0089c0de0089c0de0089Jane Doejane@example.com2025-03-25T21:02:26+09:00revert that
+5	0	src/engine.ts
+27	14	src/parser.ts
+28	14	tests/engine.test.ts
+c0de0088c0de0088c0de0088c0de0088c0de0088Jane Doejane@example.com2025-03-25T21:47:40+09:00update README
+20	25	src/utils.ts
+6	9	src/render.ts
+c0de0087c0de0087c0de0087c0de0087c0de0087Jane Doejane@example.com2025-03-24T21:19:12+09:00simplify config merge
+284	57	tests/engine.test.ts
+7	23	src/config.ts
+c0de0086c0de0086c0de0086c0de0086c0de0086Jane Doejane@example.com2025-03-24T02:43:13+09:00add JSON output
+9	9	tests/engine.test.ts
+c0de0085c0de0085c0de0085c0de0085c0de0085Jane Doejane@example.com2025-03-23T01:45:06+09:00more stuff
+8	9	src/cli.ts
+c0de0084c0de0084c0de0084c0de0084c0de0084Jane Doejane@example.com2025-03-22T15:44:28+09:00fix flaky test
+16	3	src/engine.ts
+c0de0083c0de0083c0de0083c0de0083c0de0083Jane Doejane@example.com2025-03-21T02:56:12+09:00document the API
+28	16	src/engine.ts
+6	3	src/config.ts
+c0de0082c0de0082c0de0082c0de0082c0de0082Jane Doejane@example.com2025-03-21T22:16:12+09:00tidy up types
+32	15	src/utils.ts
+c0de0081c0de0081c0de0081c0de0081c0de0081Jane Doejane@example.com2025-03-20T23:11:12+09:00tidy up types
+12	0	src/render.ts
+17	25	src/engine.ts
+c0de0080c0de0080c0de0080c0de0080c0de0080Jane Doejane@example.com2025-03-20T19:27:42+09:00fix docs links
+30	17	src/parser.ts
+30	23	tests/engine.test.ts
+c0de007fc0de007fc0de007fc0de007fc0de007fJane Doejane@example.com2025-03-19T03:47:23+09:00expose plugin API
+4	1	tests/engine.test.ts
+9	18	src/parser.ts
+c0de007ec0de007ec0de007ec0de007ec0de007eJane Doejane@example.com2025-03-19T23:26:57+09:00more stuff
+222	90	tests/engine.test.ts
+35	12	src/render.ts
+39	6	README.md
+c0de007dc0de007dc0de007dc0de007dc0de007dJane Doejane@example.com2025-03-19T01:38:56+09:00add dark theme
+35	14	src/utils.ts
+c0de007cc0de007cc0de007cc0de007cc0de007cJane Doejane@example.com2025-03-19T03:54:42+09:00revert that
+24	15	tests/engine.test.ts
+35	5	src/engine.ts
+38	22	src/parser.ts
+c0de007bc0de007bc0de007bc0de007bc0de007bJane Doejane@example.com2025-03-18T22:05:22+09:00support nested configs
+40	18	src/render.ts
+20	14	src/parser.ts
+c0de007ac0de007ac0de007ac0de007ac0de007aJane Doejane@example.com2025-03-18T20:21:11+09:00add --watch flag
+5	18	docs/guide.md
+8	19	src/config.ts
+220	179	src/engine.ts
+c0de0079c0de0079c0de0079c0de0079c0de0079Jane Doejane@example.com2025-03-18T21:46:41+09:00tidy up types
+210	122	README.md
+c0de0078c0de0078c0de0078c0de0078c0de0078Jane Doejane@example.com2025-03-17T23:59:10+09:00add JSON output
+34	7	src/parser.ts
+447	114	src/engine.ts
+c0de0077c0de0077c0de0077c0de0077c0de0077Jane Doejane@example.com2025-03-16T17:34:23+09:00expose plugin API
+34	12	src/engine.ts
+c0de0076c0de0076c0de0076c0de0076c0de0076Jane Doejane@example.com2025-03-16T22:58:25+09:00expose plugin API
+34	13	src/render.ts
+26	15	tests/engine.test.ts
+c0de0075c0de0075c0de0075c0de0075c0de0075Jane Doejane@example.com2025-03-16T00:50:45+09:00extract render module
+13	23	package.json
+40	7	README.md
+421	187	tests/engine.test.ts
+c0de0074c0de0074c0de0074c0de0074c0de0074Jane Doejane@example.com2025-03-16T22:29:55+09:00expose plugin API
+4	10	src/config.ts
+c0de0073c0de0073c0de0073c0de0073c0de0073Jane Doejane@example.com2025-03-16T20:09:58+09:00extract render module
+13	25	package.json
+28	22	src/utils.ts
+5	4	src/engine.ts
+c0de0072c0de0072c0de0072c0de0072c0de0072Jane Doejane@example.com2025-03-15T23:18:59+09:00fix docs links
+6	22	src/engine.ts
+c0de0071c0de0071c0de0071c0de0071c0de0071Jane Doejane@example.com2025-03-15T01:30:12+09:00expose plugin API
+16	18	src/engine.ts
+13	12	src/config.ts
+c0de0070c0de0070c0de0070c0de0070c0de0070Jane Doejane@example.com2025-03-15T11:35:40+09:00document the API
+23	9	src/parser.ts
+2	10	README.md
+c0de006fc0de006fc0de006fc0de006fc0de006fJane Doejane@example.com2025-03-15T22:33:14+09:00fix flaky test
+40	13	src/engine.ts
+5	16	package.json
+39	3	src/render.ts
+c0de006ec0de006ec0de006ec0de006ec0de006eJane Doejane@example.com2025-03-15T15:41:10+09:00expose plugin API
+525	149	src/engine.ts
+20	12	src/config.ts
+40	17	src/parser.ts
+39	17	src/utils.ts
+c0de006dc0de006dc0de006dc0de006dc0de006dJane Doejane@example.com2025-03-14T15:34:47+09:00fix docs links
+17	6	docs/guide.md
+8	9	README.md
+c0de006cc0de006cc0de006cc0de006cc0de006cJane Doejane@example.com2025-03-14T02:18:21+09:00implement retry backoff
+40	18	src/cli.ts
+c0de006bc0de006bc0de006bc0de006bc0de006bJane Doejane@example.com2025-03-14T15:26:13+09:00fix crash when input is empty
+31	13	tests/engine.test.ts
+9	3	src/engine.ts
+23	15	src/render.ts
+c0de006ac0de006ac0de006ac0de006ac0de006aJane Doejane@example.com2025-03-13T14:44:54+09:00asdf
+8	12	src/cli.ts
+c0de0069c0de0069c0de0069c0de0069c0de0069Jane Doejane@example.com2025-03-13T20:27:11+09:00extract render module
+3	21	src/utils.ts
+18	4	src/engine.ts
+c0de0068c0de0068c0de0068c0de0068c0de0068Jane Doejane@example.com2025-03-12T02:01:39+09:00checkpoint
+39	7	src/parser.ts
+c0de0067c0de0067c0de0067c0de0067c0de0067Jane Doejane@example.com2025-03-11T22:40:19+09:00add --watch flag
+21	11	src/parser.ts
+10	17	src/cli.ts
+37	16	tests/engine.test.ts
+13	7	src/engine.ts
+c0de0066c0de0066c0de0066c0de0066c0de0066Jane Doejane@example.com2025-03-11T19:01:11+09:00update README
+38	1	README.md
+33	11	src/render.ts
+c0de0065c0de0065c0de0065c0de0065c0de0065Jane Doejane@example.com2025-03-11T03:04:30+09:00fix typo in error message
+17	11	src/config.ts
+18	2	tests/engine.test.ts
+36	16	src/parser.ts
+c0de0064c0de0064c0de0064c0de0064c0de0064Jane Doejane@example.com2025-03-11T23:35:22+09:00add --watch flag
+22	23	src/engine.ts
+553	121	src/utils.ts
+c0de0063c0de0063c0de0063c0de0063c0de0063Jane Doejane@example.com2025-03-10T22:14:51+09:00add JSON output
+12	19	src/engine.ts
+40	11	src/cli.ts
+15	21	src/render.ts
+c0de0062c0de0062c0de0062c0de0062c0de0062Jane Doejane@example.com2025-03-09T23:00:54+09:00fix docs links
+9	3	src/engine.ts
+37	21	src/cli.ts
+33	2	README.md
+c0de0061c0de0061c0de0061c0de0061c0de0061Jane Doejane@example.com2025-03-08T23:10:29+09:00fix off-by-one in tokenizer
+35	10	src/render.ts
+11	20	src/engine.ts
+c0de0060c0de0060c0de0060c0de0060c0de0060Jane Doejane@example.com2025-03-08T10:31:28+09:00fix off-by-one in tokenizer
+14	17	src/engine.ts
+413	117	src/config.ts
+8	12	tests/engine.test.ts
+c0de005fc0de005fc0de005fc0de005fc0de005fJane Doejane@example.com2025-03-07T10:48:17+09:00expose plugin API
+33	24	src/cli.ts
+27	10	src/parser.ts
+9	12	src/engine.ts
+c0de005ec0de005ec0de005ec0de005ec0de005eJane Doejane@example.com2025-03-07T02:37:33+09:00document the API
+38	8	README.md
+38	2	src/engine.ts
+c0de005dc0de005dc0de005dc0de005dc0de005dJane Doejane@example.com2025-03-07T01:04:14+09:00tidy up types
+38	2	src/parser.ts
+c0de005cc0de005cc0de005cc0de005cc0de005cJane Doejane@example.com2025-03-07T00:06:35+09:00support nested configs
+36	23	src/parser.ts
+14	10	README.md
+40	19	tests/engine.test.ts
+2	7	package.json
+c0de005bc0de005bc0de005bc0de005bc0de005bJane Doejane@example.com2025-03-07T00:09:42+09:00fix race in cache layer
+25	8	tests/engine.test.ts
+40	0	src/engine.ts
+c0de005ac0de005ac0de005ac0de005ac0de005aJane Doejane@example.com2025-03-06T00:21:47+09:00fix off-by-one in tokenizer
+1	22	src/engine.ts
+30	25	tests/engine.test.ts
+5	2	docs/guide.md
+c0de0059c0de0059c0de0059c0de0059c0de0059Jane Doejane@example.com2025-03-05T02:51:16+09:00document the API
+551	81	src/parser.ts
+17	22	tests/engine.test.ts
+14	10	src/render.ts
+27	23	docs/guide.md
+c0de0058c0de0058c0de0058c0de0058c0de0058Jane Doejane@example.com2025-03-05T15:09:25+09:00add JSON output
+17	6	docs/guide.md
+23	23	src/engine.ts
+c0de0057c0de0057c0de0057c0de0057c0de0057Jane Doejane@example.com2025-03-05T21:04:06+09:00add dark theme
+26	10	src/engine.ts
+38	25	src/parser.ts
+c0de0056c0de0056c0de0056c0de0056c0de0056Jane Doejane@example.com2025-03-05T18:21:47+09:00add usage examples
+18	7	README.md
+337	42	src/parser.ts
+c0de0055c0de0055c0de0055c0de0055c0de0055Jane Doejane@example.com2025-03-05T22:59:45+09:00fix off-by-one in tokenizer
+5	25	src/cli.ts
+256	188	src/engine.ts
+40	20	src/render.ts
+c0de0054c0de0054c0de0054c0de0054c0de0054Jane Doejane@example.com2025-03-04T00:42:14+09:00refactor engine internals
+6	1	README.md
+c0de0053c0de0053c0de0053c0de0053c0de0053Jane Doejane@example.com2025-03-04T09:12:17+09:00support nested configs
+25	17	tests/engine.test.ts
+c0de0052c0de0052c0de0052c0de0052c0de0052Jane Doejane@example.com2025-03-04T20:13:16+09:00simplify config merge
+8	21	src/render.ts
+25	22	src/utils.ts
+c0de0051c0de0051c0de0051c0de0051c0de0051Jane Doejane@example.com2025-03-04T12:28:40+09:00add usage examples
+3	8	src/render.ts
+c0de0050c0de0050c0de0050c0de0050c0de0050Jane Doejane@example.com2025-03-04T21:06:34+09:00tidy up types
+392	160	src/parser.ts
+c0de004fc0de004fc0de004fc0de004fc0de004fJane Doejane@example.com2025-03-03T00:03:08+09:00add streaming parser
+1	23	src/engine.ts
+c0de004ec0de004ec0de004ec0de004ec0de004eJane Doejane@example.com2025-03-02T02:29:48+09:00wip: refactor
+28	13	src/parser.ts
+12	8	src/config.ts
+c0de004dc0de004dc0de004dc0de004dc0de004dJane Doejane@example.com2025-03-02T02:10:03+09:00rename Scanner to Engine
+6	18	src/utils.ts
+c0de004cc0de004cc0de004cc0de004cc0de004cJane Doejane@example.com2025-02-28T19:29:47+09:00fix memory leak in watcher
+26	4	src/cli.ts
+37	2	package.json
+12	19	src/parser.ts
+c0de004bc0de004bc0de004bc0de004bc0de004bJane Doejane@example.com2025-02-28T00:39:50+09:00bugfix: handle null author
+35	19	tests/engine.test.ts
+4	21	src/utils.ts
+c0de004ac0de004ac0de004ac0de004ac0de004aJane Doejane@example.com2025-02-28T21:51:11+09:00add --watch flag
+1	8	src/config.ts
+16	24	src/parser.ts
+440	198	src/engine.ts
+c0de0049c0de0049c0de0049c0de0049c0de0049Jane Doejane@example.com2025-02-28T22:23:54+09:00oops
+15	23	src/render.ts
+c0de0048c0de0048c0de0048c0de0048c0de0048Jane Doejane@example.com2025-02-28T02:34:53+09:00fix typo in error message
+33	8	src/cli.ts
+29	5	src/parser.ts
+c0de0047c0de0047c0de0047c0de0047c0de0047Jane Doejane@example.com2025-02-27T01:16:29+09:00rename Scanner to Engine
+10	11	src/parser.ts
+20	20	package.json
+16	10	src/engine.ts
+c0de0046c0de0046c0de0046c0de0046c0de0046Jane Doejane@example.com2025-02-27T21:56:39+09:00add usage examples
+19	5	src/engine.ts
+c0de0045c0de0045c0de0045c0de0045c0de0045Jane Doejane@example.com2025-02-25T02:29:38+09:00add usage examples
+6	0	src/parser.ts
+c0de0044c0de0044c0de0044c0de0044c0de0044Jane Doejane@example.com2025-02-25T22:27:46+09:00oops
+39	17	src/cli.ts
+13	18	README.md
+c0de0043c0de0043c0de0043c0de0043c0de0043Jane Doejane@example.com2025-02-25T02:00:06+09:00update README
+3	6	src/engine.ts
+c0de0042c0de0042c0de0042c0de0042c0de0042Jane Doejane@example.com2025-02-24T23:43:36+09:00add streaming parser
+20	24	src/cli.ts
+27	19	src/engine.ts
+3	19	package.json
+c0de0041c0de0041c0de0041c0de0041c0de0041Jane Doejane@example.com2025-02-24T22:13:53+09:00simplify config merge
+4	24	src/render.ts
+34	18	src/parser.ts
+c0de0040c0de0040c0de0040c0de0040c0de0040Jane Doejane@example.com2025-02-15T02:29:52+09:00fix crash when input is empty
+20	24	src/parser.ts
+3	8	README.md
+c0de003fc0de003fc0de003fc0de003fc0de003fJane Doejane@example.com2025-02-15T15:21:28+09:00add streaming parser
+7	0	tests/engine.test.ts
+3	13	src/parser.ts
+1	0	src/render.ts
+158	33	src/engine.ts
+c0de003ec0de003ec0de003ec0de003ec0de003eJane Doejane@example.com2025-02-15T22:52:25+09:00add JSON output
+15	21	src/utils.ts
+21	24	src/parser.ts
+c0de003dc0de003dc0de003dc0de003dc0de003dJane Doejane@example.com2025-02-14T10:51:32+09:00revert that
+21	17	src/utils.ts
+27	8	docs/guide.md
+37	5	src/engine.ts
+c0de003cc0de003cc0de003cc0de003cc0de003cJane Doejane@example.com2025-02-14T23:51:57+09:00tidy up types
+35	7	tests/engine.test.ts
+25	2	docs/guide.md
+c0de003bc0de003bc0de003bc0de003bc0de003bJane Doejane@example.com2025-02-14T02:44:10+09:00fix flaky test
+1	2	tests/engine.test.ts
+14	16	src/parser.ts
+c0de003ac0de003ac0de003ac0de003ac0de003aJane Doejane@example.com2025-02-13T02:29:03+09:00refactor engine internals
+21	4	tests/engine.test.ts
+33	20	src/config.ts
+c0de0039c0de0039c0de0039c0de0039c0de0039Jane Doejane@example.com2025-02-13T00:55:35+09:00add dark theme
+539	49	src/engine.ts
+c0de0038c0de0038c0de0038c0de0038c0de0038Jane Doejane@example.com2025-02-07T17:58:43+09:00add dark theme
+36	5	tests/engine.test.ts
+c0de0037c0de0037c0de0037c0de0037c0de0037Jane Doejane@example.com2025-02-07T21:14:05+09:00fix flaky test
+36	0	src/render.ts
+c0de0036c0de0036c0de0036c0de0036c0de0036Jane Doejane@example.com2025-02-07T03:28:44+09:00fix off-by-one in tokenizer
+219	103	docs/guide.md
+5	9	src/config.ts
+11	5	src/render.ts
+18	24	src/utils.ts
+c0de0035c0de0035c0de0035c0de0035c0de0035Jane Doejane@example.com2025-02-07T03:29:24+09:00bugfix: handle null author
+22	5	src/config.ts
+15	19	src/cli.ts
+557	175	src/engine.ts
+c0de0034c0de0034c0de0034c0de0034c0de0034Jane Doejane@example.com2025-02-07T01:54:31+09:00add dark theme
+26	10	src/utils.ts
+8	10	src/render.ts
+c0de0033c0de0033c0de0033c0de0033c0de0033Jane Doejane@example.com2025-02-05T22:23:29+09:00expose plugin API
+19	16	src/cli.ts
+12	16	src/utils.ts
+10	6	src/config.ts
+7	6	src/parser.ts
+c0de0032c0de0032c0de0032c0de0032c0de0032Jane Doejane@example.com2025-02-05T16:27:59+09:00fix typo in error message
+3	6	src/utils.ts
+c0de0031c0de0031c0de0031c0de0031c0de0031Jane Doejane@example.com2025-02-05T20:00:58+09:00fix typo in error message
+510	172	src/parser.ts
+9	12	src/engine.ts
+11	9	src/cli.ts
+25	3	src/config.ts
+c0de0030c0de0030c0de0030c0de0030c0de0030Jane Doejane@example.com2025-02-05T13:13:19+09:00rename Scanner to Engine
+186	108	src/engine.ts
+13	14	src/cli.ts
+c0de002fc0de002fc0de002fc0de002fc0de002fJane Doejane@example.com2025-02-05T01:29:47+09:00add dark theme
+31	10	src/parser.ts
+c0de002ec0de002ec0de002ec0de002ec0de002eJane Doejane@example.com2025-02-04T23:02:48+09:00add JSON output
+11	23	src/parser.ts
+c0de002dc0de002dc0de002dc0de002dc0de002dJane Doejane@example.com2025-02-04T02:37:29+09:00document the API
+435	152	src/config.ts
+420	95	src/parser.ts
+18	12	tests/engine.test.ts
+c0de002cc0de002cc0de002cc0de002cc0de002cJane Doejane@example.com2025-02-03T03:40:05+09:00wip
+19	19	src/render.ts
+39	23	src/parser.ts
+c0de002bc0de002bc0de002bc0de002bc0de002bJane Doejane@example.com2025-02-03T03:53:58+09:00fix flaky test
+38	14	src/parser.ts
+25	15	package.json
+c0de002ac0de002ac0de002ac0de002ac0de002aJane Doejane@example.com2025-02-03T20:41:04+09:00fix race in cache layer
+17	2	package.json
+39	25	src/config.ts
+2	6	src/parser.ts
+32	16	src/cli.ts
+c0de0029c0de0029c0de0029c0de0029c0de0029Jane Doejane@example.com2025-02-03T19:11:34+09:00oops
+1	22	src/parser.ts
+c0de0028c0de0028c0de0028c0de0028c0de0028Jane Doejane@example.com2025-02-03T22:06:57+09:00fix crash when input is empty
+15	0	package.json
+20	9	src/cli.ts
+36	10	src/engine.ts
+39	3	tests/engine.test.ts
+c0de0027c0de0027c0de0027c0de0027c0de0027Jane Doejane@example.com2025-02-02T23:37:54+09:00add streaming parser
+12	8	tests/engine.test.ts
+19	16	src/engine.ts
+c0de0026c0de0026c0de0026c0de0026c0de0026Jane Doejane@example.com2025-02-02T15:10:23+09:00add dark theme
+16	10	README.md
+c0de0025c0de0025c0de0025c0de0025c0de0025Jane Doejane@example.com2025-02-02T23:30:30+09:00update README
+233	116	src/cli.ts
+29	23	src/parser.ts
+c0de0024c0de0024c0de0024c0de0024c0de0024Jane Doejane@example.com2025-01-31T12:41:10+09:00fix memory leak in watcher
+17	20	tests/engine.test.ts
+5	21	docs/guide.md
+37	18	src/cli.ts
+c0de0023c0de0023c0de0023c0de0023c0de0023Jane Doejane@example.com2025-01-31T01:27:29+09:00document the API
+15	7	src/cli.ts
+14	21	src/config.ts
+c0de0022c0de0022c0de0022c0de0022c0de0022Jane Doejane@example.com2025-01-31T23:48:41+09:00asdf
+12	5	README.md
+27	3	src/utils.ts
+14	17	src/parser.ts
+c0de0021c0de0021c0de0021c0de0021c0de0021Jane Doejane@example.com2025-01-31T22:59:13+09:00rename Scanner to Engine
+24	23	src/cli.ts
+18	0	src/engine.ts
+9	7	src/parser.ts
+c0de0020c0de0020c0de0020c0de0020c0de0020Jane Doejane@example.com2025-01-30T00:45:43+09:00checkpoint
+19	9	tests/engine.test.ts
+c0de001fc0de001fc0de001fc0de001fc0de001fJane Doejane@example.com2025-01-30T02:31:36+09:00tidy up types
+32	20	src/cli.ts
+5	2	src/utils.ts
+28	14	README.md
+c0de001ec0de001ec0de001ec0de001ec0de001eJane Doejane@example.com2025-01-29T20:30:56+09:00update README
+35	10	src/engine.ts
+c0de001dc0de001dc0de001dc0de001dc0de001dJane Doejane@example.com2025-01-28T22:40:41+09:00bugfix: handle null author
+37	12	src/engine.ts
+c0de001cc0de001cc0de001cc0de001cc0de001cJane Doejane@example.com2025-01-27T14:49:02+09:00add --watch flag
+16	23	src/utils.ts
+22	13	src/engine.ts
+2	13	src/render.ts
+30	23	tests/engine.test.ts
+c0de001bc0de001bc0de001bc0de001bc0de001bJane Doejane@example.com2025-01-27T03:38:02+09:00extract render module
+17	11	src/parser.ts
+18	6	tests/engine.test.ts
+17	16	src/engine.ts
+c0de001ac0de001ac0de001ac0de001ac0de001aJane Doejane@example.com2025-01-27T01:21:32+09:00fix off-by-one in tokenizer
+21	12	README.md
+15	25	src/cli.ts
+20	17	tests/engine.test.ts
+c0de0019c0de0019c0de0019c0de0019c0de0019Jane Doejane@example.com2025-01-27T01:17:05+09:00fix docs links
+5	12	tests/engine.test.ts
+24	17	docs/guide.md
+23	10	src/utils.ts
+36	3	src/render.ts
+c0de0018c0de0018c0de0018c0de0018c0de0018Jane Doejane@example.com2025-01-24T20:28:24+09:00simplify config merge
+34	15	src/engine.ts
+c0de0017c0de0017c0de0017c0de0017c0de0017Jane Doejane@example.com2025-01-22T20:41:06+09:00refactor engine internals
+589	95	src/config.ts
+30	15	src/engine.ts
+17	8	src/parser.ts
+c0de0016c0de0016c0de0016c0de0016c0de0016Jane Doejane@example.com2025-01-20T00:38:26+09:00bugfix: handle null author
+27	19	src/engine.ts
+11	7	src/render.ts
+22	4	src/utils.ts
+c0de0015c0de0015c0de0015c0de0015c0de0015Jane Doejane@example.com2025-01-20T02:18:18+09:00expose plugin API
+2	18	package.json
+c0de0014c0de0014c0de0014c0de0014c0de0014Jane Doejane@example.com2025-01-19T21:03:08+09:00add JSON output
+29	10	src/parser.ts
+22	16	src/engine.ts
+c0de0013c0de0013c0de0013c0de0013c0de0013Jane Doejane@example.com2025-01-19T22:16:11+09:00add JSON output
+38	7	README.md
+10	1	src/parser.ts
+26	12	src/config.ts
+c0de0012c0de0012c0de0012c0de0012c0de0012Jane Doejane@example.com2025-01-19T02:19:23+09:00expose plugin API
+37	18	package.json
+c0de0011c0de0011c0de0011c0de0011c0de0011Jane Doejane@example.com2025-01-19T23:43:21+09:00add streaming parser
+36	15	src/render.ts
+c0de0010c0de0010c0de0010c0de0010c0de0010Jane Doejane@example.com2025-01-19T00:14:01+09:00update README
+11	19	src/utils.ts
+29	6	tests/engine.test.ts
+c0de000fc0de000fc0de000fc0de000fc0de000fJane Doejane@example.com2025-01-18T19:19:10+09:00wip: refactor
+13	6	src/config.ts
+9	2	tests/engine.test.ts
+15	21	src/engine.ts
+c0de000ec0de000ec0de000ec0de000ec0de000eJane Doejane@example.com2025-01-18T20:16:18+09:00add streaming parser
+35	11	README.md
+12	16	src/render.ts
+c0de000dc0de000dc0de000dc0de000dc0de000dJane Doejane@example.com2025-01-18T16:15:18+09:00fix crash when input is empty
+34	1	src/engine.ts
+548	104	src/cli.ts
+c0de000cc0de000cc0de000cc0de000cc0de000cJane Doejane@example.com2025-01-15T17:40:04+09:00add streaming parser
+6	17	src/cli.ts
+179	42	src/engine.ts
+36	3	tests/engine.test.ts
+c0de000bc0de000bc0de000bc0de000bc0de000bJane Doejane@example.com2025-01-15T18:13:56+09:00add dark theme
+26	1	src/parser.ts
+33	24	src/engine.ts
+c0de000ac0de000ac0de000ac0de000ac0de000aJane Doejane@example.com2025-01-15T22:48:43+09:00fix off-by-one in tokenizer
+13	21	src/engine.ts
+c0de0009c0de0009c0de0009c0de0009c0de0009Jane Doejane@example.com2025-01-15T00:49:41+09:00support nested configs
+37	9	tests/engine.test.ts
+c0de0008c0de0008c0de0008c0de0008c0de0008Jane Doejane@example.com2025-01-15T22:58:49+09:00add dark theme
+32	12	src/parser.ts
+12	10	src/render.ts
+c0de0007c0de0007c0de0007c0de0007c0de0007Jane Doejane@example.com2025-01-12T23:21:50+09:00document the API
+26	10	src/engine.ts
+40	2	src/render.ts
+24	16	tests/engine.test.ts
+c0de0006c0de0006c0de0006c0de0006c0de0006Jane Doejane@example.com2025-01-12T23:38:25+09:00expose plugin API
+38	24	src/engine.ts
+14	10	docs/guide.md
+38	22	src/cli.ts
+18	7	src/render.ts
+c0de0005c0de0005c0de0005c0de0005c0de0005Jane Doejane@example.com2025-01-08T22:57:26+09:00rename Scanner to Engine
+32	23	src/cli.ts
+35	1	src/utils.ts
+599	31	docs/guide.md
+c0de0004c0de0004c0de0004c0de0004c0de0004Jane Doejane@example.com2025-01-01T22:11:19+09:00simplify config merge
+28	0	src/cli.ts
+c0de0003c0de0003c0de0003c0de0003c0de0003Jane Doejane@example.com2025-01-01T03:16:42+09:00more stuff
+34	17	README.md
+11	1	src/config.ts
+c0de0002c0de0002c0de0002c0de0002c0de0002Jane Doejane@example.com2025-01-01T01:20:04+09:00fix docs links
+431	146	src/render.ts
+355	159	src/cli.ts
+23	19	docs/guide.md
+c0de0001c0de0001c0de0001c0de0001c0de0001Jane Doejane@example.com2025-01-01T03:00:55+09:00oops
+33	1	src/parser.ts
+c0de0000c0de0000c0de0000c0de0000c0de0000Jane Doejane@example.com2025-01-01T01:08:44+09:00fix docs links
+36	22	src/utils.ts
+33	25	src/engine.ts

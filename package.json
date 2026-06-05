@@ -1,0 +1,70 @@
+{
+  "name": "coderecap",
+  "version": "0.1.0",
+  "description": "Spotify Wrapped for your git history — a beautiful, shareable year-in-code recap generated locally from any repo (public, private, or work). Nothing uploaded. Prints a terminal card and exports an SVG/JSON/Markdown recap.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "bin": {
+    "coderecap": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "example": "node dist/cli.js scan --stdin --repo nebula --year 2025 --all-authors < examples/sample.gitlog.txt",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "git",
+    "wrapped",
+    "git-wrapped",
+    "gitwrapped",
+    "spotify-wrapped",
+    "year-in-review",
+    "year-in-code",
+    "git-stats",
+    "git-history",
+    "developer-stats",
+    "contribution-graph",
+    "recap",
+    "git-log",
+    "cli"
+  ],
+  "author": "didrod205 (https://github.com/didrod205)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/didrod205/coderecap.git"
+  },
+  "bugs": {
+    "url": "https://github.com/didrod205/coderecap/issues"
+  },
+  "homepage": "https://github.com/didrod205/coderecap#readme",
+  "dependencies": {
+    "cac": "^6.7.14",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

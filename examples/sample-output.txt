@@ -1,0 +1,32 @@
+
+  ● coderecap  ·  nebula 2025
+  🔒 100% local — nothing was uploaded
+
+  🦉  The Night Owl
+     Your best commits happen after dark.
+
+  600 commits   ·   204 active days   ·   +65,285 -26,671 lines
+
+  Highlights
+  🔥 streak       29 days  (2025-03-02 → 2025-03-30)
+  🌙 peak hour    11 PM
+  📅 favorite day Wednesday
+  📈 busiest day  2025-01-01 (5 commits)
+  📂 files        10 touched
+
+  When you commit  (midnight → 11pm)
+  ▇▇▇▄▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▄▄▇█
+  12a   3    6    9    12p   3    6    9   11
+
+  Most-touched files
+  src/engine.ts  252 commits
+  src/parser.ts  199 commits
+  src/render.ts  173 commits
+  src/cli.ts     144 commits
+  src/utils.ts   131 commits
+
+  Top words  fix×175 · add×121 · api×51 · engine×40 · dark×29
+  33% "fix" · 17% "wip"/throwaway · avg 18 chars
+
+  everyone · generated locally by coderecap
+
